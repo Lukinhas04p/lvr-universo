@@ -1,5 +1,7 @@
 # Elizeu • O Guerreiro Santificado | Biblioteca 3.0
 
+**[Direção atual de Elizeu](../../producao/DIRECAO.md)** — seguir a [ficha original](../01_Elenco/Elizeu.webp) para o desenho e as proporções. Priorizar atuação fluida e passos naturais, sem batidas metálicas ao andar. Os testes 3D servem para estudar movimento e câmera.
+
 **Comece pelo [guia](Elizeu_Guia_v3.pdf)** e pelo [teaser vertical](video/Elizeu_Tres_Batidas_Vertical.mp4) ou [horizontal](video/Elizeu_Tres_Batidas_Horizontal.mp4). Os vídeos têm 21 segundos, som original de referência, texto e nenhuma voz. Para postar, use apenas o MP4 desejado e confira as [sugestões de descrição](producao/publicacao.md) e [legendas acessíveis](producao/acessibilidade.srt). A montagem antecipa a mina e não altera a ordem narrativa do episódio.
 
 ## Para dirigir uma cena

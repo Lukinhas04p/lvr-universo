@@ -1,5 +1,15 @@
 # Direção de animação • LvR Cinematic Flow
 
+## Elizeu • Direção aprovada em 20/12/2026
+
+A [ficha original de Elizeu](../elizeu/01_Elenco/Elizeu.webp) é a referência principal para desenho, silhueta e proporções. O título vigente continua **Elizeu — O Guerreiro Santificado**. Em caso de divergência com os testes 3D, seguir a ficha para o acabamento visual e estas orientações para o som.
+
+- **Desenho.** Manter o corpo esguio e atlético, a cintura definida e os ombros naturais. Mostrar as placas gastas acompanhando o corpo, o couro, o capuz sobre o elmo e as dobras irregulares do manto vermelho. Evitar volumes cilíndricos rígidos e aparência de lata.
+- **Animação.** Buscar a fluidez de uma série de anime desenhada. Usar a maquete 3D para planejar volume, perspectiva e câmera. Desenhar as transições entre poses, com transferência de peso, giro do olhar pelo elmo, resposta dos ombros e atraso do tecido. O personagem deve continuar vivo nas pausas.
+- **Som.** Usar passos naturais de botas conforme o piso, com tecido, respiração e ambiente discretos. Retirar a batida metálica e o tilintar repetido da armadura ao caminhar. Reservar som de metal para contatos específicos que o justifiquem, como um choque de espadas.
+
+Aplicar nas próximas produções. Os estudos e vídeos anteriores ficam preservados como material de trabalho.
+
 ## Antes da animação
 1. Escolher uma intenção observável e uma mudança por plano. Desenhar poses de entrada, antecipação, contato, esforço e recuperação. Marcar no chão o apoio dos pés e os eixos dos olhares. Conferir a silhueta em miniatura.
 2. Em cenário 3D, bloquear caminho, alturas, sol e lente. Projetar o chão e os volumes para guiar o desenho 2D. Redesenhar frente, três quartos, perfil e costas quando a câmera contornar o personagem. Sinalizar material provisório se a maquete ainda faltar.
