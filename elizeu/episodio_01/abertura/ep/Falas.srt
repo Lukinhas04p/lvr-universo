@@ -1,0 +1,40 @@
+1
+00:00:08,670 --> 00:00:10,120
+Com licença!
+
+2
+00:00:20,200 --> 00:00:21,880
+Obrigada, senhor!
+
+3
+00:00:22,520 --> 00:00:24,830
+Guerreiro Santificado! Espere!
+
+4
+00:00:26,250 --> 00:00:28,950
+Eu cuido desta aldeia.
+
+5
+00:00:29,160 --> 00:00:32,100
+Tem uma coisa na caverna, logo ali.
+
+6
+00:00:32,220 --> 00:00:35,160
+Meus homens não conseguem mais trabalhar.
+
+7
+00:00:36,810 --> 00:00:39,050
+O que você viu lá dentro?
+
+8
+00:00:39,680 --> 00:00:42,300
+Eu ouvi meu filho me chamar.
+
+9
+00:00:42,570 --> 00:00:44,740
+Mas, quando voltei pra casa...
+
+10
+00:00:44,940 --> 00:00:46,990
+ele tava dormindo.
+
