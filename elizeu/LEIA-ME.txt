@@ -1,0 +1,3 @@
+Elizeu — O Guerreiro Santificado | LvR Studios 1.0
+Abra o PDF no celular ou o HTML em um navegador para filtrar e assistir. O MP4 com áudio está em 04_Teste. As pranchas são estudos, não modelos 3D ou animações acabadas. A ficha original conserva o título antigo.
+Para retomar em outro chat, anexe o ZIP e peça para consultar 05_Producao/Indice.json e Guia.md antes de planejar os planos. Preserve as definições. Use Planos.csv para revisar a cena da maçã e Novo_plano.md para cenas novas.

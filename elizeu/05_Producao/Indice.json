@@ -1,0 +1,465 @@
+{
+  "versao": "1.0",
+  "fps": 24,
+  "quadros": "base zero, fim inclusivo",
+  "fichas": [
+    {
+      "id": "S01",
+      "grupo": "Série",
+      "nome": "Identidade",
+      "status": "Definido",
+      "imagem": "1",
+      "nota": "Elizeu • O Guerreiro Santificado. Um jovem de fé atravessa povoados onde os demônios dão forma a conflitos humanos. Ele também precisa aprender o que lê na Bíblia. A ficha antiga orienta o desenho. O subtítulo impresso nela foi substituído.",
+      "arquivos": []
+    },
+    {
+      "id": "S02",
+      "grupo": "Série",
+      "nome": "O medo em Pedra Alta",
+      "status": "Em estudo",
+      "imagem": "Pedra_Alta",
+      "nota": "Elizeu chega à aldeia de mercadores. O líder conta que uma criatura expulsou os mineiros da caverna próxima. Antes de mostrar o monstro, revelar o custo do silêncio na mina com um carrinho vazio e ferramentas paradas.",
+      "arquivos": [
+        "02_Lugares/Pedra_Alta.png"
+      ]
+    },
+    {
+      "id": "S03",
+      "grupo": "Série",
+      "nome": "A memória do vale",
+      "status": "Arquivo",
+      "imagem": "Vale Montanh",
+      "nota": "A floresta e a luta contra a Ansiedade pertencem à história anterior. Guardar a relação entre queda, oração e retomada. Na reflexão Quando a alma se cansa, consultar o ritmo da leitura e as pausas do pôr do sol.",
+      "arquivos": [
+        "03_Gestos/Vale Montanhoso ao Pôr do Sol.gif"
+      ]
+    },
+    {
+      "id": "S04",
+      "grupo": "Série",
+      "nome": "A pergunta do episódio",
+      "status": "Proposta",
+      "imagem": "Cavaleiro em",
+      "nota": "O que Elizeu faz quando sente o mesmo medo dos mineiros? A mão vacila antes de tocar a lanterna. Ele ora, respira e pede que um mineiro lhe mostre o caminho. Estudar Isaías 41,10 para o desfecho.",
+      "arquivos": [
+        "03_Gestos/Cavaleiro em oração ao pôr do sol(2).gif"
+      ]
+    },
+    {
+      "id": "P01",
+      "grupo": "Elenco",
+      "nome": "Elizeu",
+      "status": "Definido",
+      "imagem": "Elizeu",
+      "nota": "24 anos, 1,82 m, atlético e esguio. Aço escuro gasto, capuz sobre elmo fechado, fenda preta sem olhos visíveis, manto carmesim rasgado e cruz clara nas costas. Reservado, perseverante, tende a carregar tudo sozinho. A fé orienta suas decisões.",
+      "arquivos": [
+        "01_Elenco/Elizeu.webp",
+        "04_Teste/Elizeu_A_Maca_de_Pedra_Alta.mp4"
+      ]
+    },
+    {
+      "id": "P02",
+      "grupo": "Elenco",
+      "nome": "Líder da aldeia",
+      "status": "Em estudo",
+      "imagem": "402",
+      "nota": "Edmund é o nome de trabalho. Cabelos e barba grisalhos, túnica azul, manto castanho e fechos dourados. Chama de longe, perde o fôlego ao chegar e baixa a voz ao mencionar a mina. Fixar idade e vistas laterais.",
+      "inicio": 383,
+      "fim": 419,
+      "arquivos": [
+        "03_Gestos/edmund.png",
+        "04_Teste/Elizeu_A_Maca_de_Pedra_Alta.mp4",
+        "04_Teste/mixapple.wav"
+      ]
+    },
+    {
+      "id": "P03",
+      "grupo": "Elenco",
+      "nome": "Menina da maçã",
+      "status": "Em estudo",
+      "imagem": "165",
+      "nota": "Trança castanha, blusa creme e vestido mostarda. Primeiro acompanha a fruta, depois ergue os olhos até o elmo. Recebe a maçã com as duas mãos. Conferir a altura em relação ao joelho de Elizeu e o lado da trança.",
+      "inicio": 280,
+      "fim": 306,
+      "arquivos": [
+        "03_Gestos/girl.png",
+        "04_Teste/Elizeu_A_Maca_de_Pedra_Alta.mp4",
+        "04_Teste/mixapple.wav"
+      ]
+    },
+    {
+      "id": "P04",
+      "grupo": "Elenco",
+      "nome": "Carregador da feira",
+      "status": "Em estudo",
+      "imagem": "18",
+      "nota": "Atravessa da direita para a esquerda, ocupado com o peso do caixote. Inclina o torso para compensar a carga. Os dedos ficam sob a borda até ele sair do quadro. A passagem provoca o desvio de Elizeu.",
+      "arquivos": [
+        "03_Gestos/dodge.png"
+      ]
+    },
+    {
+      "id": "P05",
+      "grupo": "Elenco",
+      "nome": "Feirantes e viajantes",
+      "status": "Estudo",
+      "imagem": "Feirantes",
+      "nota": "Separar o homem de azul, a mulher com cesto, o menino e o idoso. Dar um destino a cada um. Variar velocidade e pausas. Usar as poses para estudar silhuetas. Corrigir apoio e perspectiva antes de inserir os figurantes.",
+      "arquivos": [
+        "01_Elenco/Feirantes.png"
+      ]
+    },
+    {
+      "id": "P06",
+      "grupo": "Elenco",
+      "nome": "Sentinelas e família",
+      "status": "Proposta",
+      "imagem": "Portao",
+      "nota": "No portão, uma sentinela abre passagem enquanto a outra vigia a estrada. Uma criança reconhece o viajante e puxa a manga da mãe. Manter esta dupla separada da menina da maçã até decidir o parentesco. Faltam desenhos.",
+      "arquivos": [
+        "02_Lugares/Portao.png"
+      ]
+    },
+    {
+      "id": "P07",
+      "grupo": "Elenco",
+      "nome": "Mineiros e testemunha",
+      "status": "Proposta",
+      "imagem": "-",
+      "nota": "O grupo perdeu o trabalho. Um sobrevivente tenta acender a lanterna e erra a pederneira duas vezes. Conta que viu a própria casa em chamas na mina e encontrou a família a salvo na volta. Preparar ficha de rosto, roupa e mãos.",
+      "arquivos": []
+    },
+    {
+      "id": "P08",
+      "grupo": "Elenco",
+      "nome": "Demônio do Medo",
+      "status": "Em estudo",
+      "imagem": "-",
+      "nota": "A presença na caverna está definida. Para testar, uma sombra se adianta ao movimento de quem a projeta. O som da respiração vem do fundo da mina. Reservar a primeira silhueta completa para quando a lanterna apagar. Desenho pendente.",
+      "arquivos": []
+    },
+    {
+      "id": "P09",
+      "grupo": "Elenco",
+      "nome": "Demônio da Ansiedade",
+      "status": "Arquivo",
+      "imagem": "-",
+      "nota": "Adversário da floresta. Cercava Elizeu com cópias e provocações. Guardar o cerco como marca daquele confronto. Para diferenciar o Medo, explorar isolamento e espaço vazio. Falta uma ficha visual isolada do primeiro adversário.",
+      "arquivos": []
+    },
+    {
+      "id": "P10",
+      "grupo": "Elenco",
+      "nome": "Atuação sob o elmo",
+      "status": "Direção",
+      "imagem": "377",
+      "nota": "Construir o olhar pela orientação da fenda. Na escuta, interromper o passo e inclinar a cabeça. Para consolar, baixar até a altura do outro. Na decisão, soltar os dedos antes de firmar o punho. Manter a cruz presa às dobras da capa.",
+      "arquivos": []
+    },
+    {
+      "id": "L01",
+      "grupo": "Mundo",
+      "nome": "Geografia de Pedra Alta",
+      "status": "Em estudo",
+      "imagem": "Pedra_Alta",
+      "nota": "Trajeto de referência pela estrada, portão, rua de barracas, praça e trilha da mina. Manter a serra como marco. Na próxima maquete 3D, travar a posição do sol, a largura do arco e a distância entre as bancas.",
+      "arquivos": [
+        "02_Lugares/Pedra_Alta.png"
+      ]
+    },
+    {
+      "id": "L02",
+      "grupo": "Mundo",
+      "nome": "Portão e rua central",
+      "status": "Em estudo",
+      "imagem": "Rua",
+      "nota": "Pedra clara, madeira escura, toldos quentes e sombras violetas. O arco deve permanecer identificável na contracena de volta. As imagens são estudos 2D. Falta construir e validar o espaço 3D com um trajeto contínuo.",
+      "arquivos": [
+        "02_Lugares/Rua.png"
+      ]
+    },
+    {
+      "id": "L03",
+      "grupo": "Mundo",
+      "nome": "A boca da mina",
+      "status": "Proposta",
+      "imagem": "-",
+      "nota": "Do exterior ainda se ouve o mercado. Depois da primeira curva restam água, tração de corrente e respiração. A luz quente se reduz a um reflexo na armadura. Desenhar entrada, curva e salão, com a mesma direção de saída.",
+      "arquivos": []
+    },
+    {
+      "id": "L04",
+      "grupo": "Mundo",
+      "nome": "Objetos de continuidade",
+      "status": "Definido",
+      "imagem": "Cavaleiro Li",
+      "nota": "Espada com a inscrição “Ainda que eu ande pelo vale”. Bíblia de couro com cruz. A ficha também mostra escudo, bolsa, mantimentos e cantil. Registrar em cada plano o que Elizeu carrega, de que lado e em qual mão.",
+      "arquivos": [
+        "03_Gestos/Cavaleiro Limpando a Espada ao Pôr do Sol.gif"
+      ]
+    },
+    {
+      "id": "M01",
+      "grupo": "Movimento",
+      "nome": "Passo e desvio",
+      "status": "Teste",
+      "imagem": "18",
+      "nota": "Apoiar o pé externo, levar o quadril para o lado, recolher o ombro e recuperar a passada. O caixote precisa passar sem tocar a espada. Rever a sola quadro a quadro para evitar que deslize pelo chão.",
+      "inicio": 0,
+      "fim": 41,
+      "arquivos": [
+        "03_Gestos/dodge.png",
+        "04_Teste/Elizeu_A_Maca_de_Pedra_Alta.mp4",
+        "04_Teste/mixapple.wav"
+      ]
+    },
+    {
+      "id": "M02",
+      "grupo": "Movimento",
+      "nome": "Queda da maçã",
+      "status": "Teste",
+      "imagem": "80",
+      "nota": "Mostrar primeiro a fruta escapando da cesta. Na versão atual ela já entra no ar. Conservar direção da direita para a esquerda, rotação e sombra de contato. Reduzir a altura dos saltos e deixar a maçã parar junto à bota.",
+      "inicio": 42,
+      "fim": 95,
+      "arquivos": [
+        "02_Lugares/Botas.png",
+        "04_Teste/Elizeu_A_Maca_de_Pedra_Alta.mp4",
+        "04_Teste/mixapple.wav"
+      ]
+    },
+    {
+      "id": "M03",
+      "grupo": "Movimento",
+      "nome": "Ajoelhar e pegar",
+      "status": "Teste",
+      "imagem": "117",
+      "nota": "A fenda aponta para baixo antes do peito. Um pé avança, o joelho oposto desce, a mão abre e envolve a fruta. Conferir se o peso passa para a perna de apoio. Travar o tamanho da maçã pela largura da luva.",
+      "inicio": 96,
+      "fim": 140,
+      "arquivos": [
+        "03_Gestos/kneel.png",
+        "04_Teste/Elizeu_A_Maca_de_Pedra_Alta.mp4",
+        "04_Teste/mixapple.wav"
+      ]
+    },
+    {
+      "id": "M04",
+      "grupo": "Movimento",
+      "nome": "Corrida e surpresa",
+      "status": "Teste",
+      "imagem": "143",
+      "nota": "A menina acelera, freia em dois passos curtos e ergue a cabeça. A trança continua depois da parada. Preservar a direção do olhar para a esquerda quando o corte volta ao rosto.",
+      "inicio": 141,
+      "fim": 169,
+      "arquivos": [
+        "03_Gestos/girl.png",
+        "04_Teste/Elizeu_A_Maca_de_Pedra_Alta.mp4",
+        "04_Teste/mixapple.wav"
+      ]
+    },
+    {
+      "id": "M05",
+      "grupo": "Movimento",
+      "nome": "Limpar a fruta",
+      "status": "Teste",
+      "imagem": "190",
+      "nota": "Segurar a maçã, puxar uma dobra do manto, girar o fruto uma vez e conferir o brilho. Manter os dedos em contato e acompanhar o desgaste da luva. Incluir uma pausa curta antes da oferta.",
+      "inicio": 170,
+      "fim": 224,
+      "arquivos": [
+        "03_Gestos/wipe.png",
+        "04_Teste/Elizeu_A_Maca_de_Pedra_Alta.mp4",
+        "04_Teste/mixapple.wav"
+      ]
+    },
+    {
+      "id": "M06",
+      "grupo": "Movimento",
+      "nome": "Entregar e soltar",
+      "status": "Teste",
+      "imagem": "248",
+      "nota": "Elizeu à esquerda, menina à direita. Ela toca a maçã antes de ele abrir os dedos. Deixar o peso passar para as mãos dela. Acrescentar um aceno discreto do elmo depois do agradecimento.",
+      "inicio": 225,
+      "fim": 279,
+      "arquivos": [
+        "03_Gestos/gift.png",
+        "04_Teste/Elizeu_A_Maca_de_Pedra_Alta.mp4",
+        "04_Teste/mixapple.wav"
+      ]
+    },
+    {
+      "id": "M07",
+      "grupo": "Movimento",
+      "nome": "Ouvir e virar",
+      "status": "Teste",
+      "imagem": "377",
+      "nota": "O chamado vem de fora. Testar seis quadros de escuta, oito de giro do elmo e dez para o peito acompanhar. A capa termina depois. Verificar em três quartos se a cabeça continua encaixada entre as ombreiras.",
+      "inicio": 358,
+      "fim": 382,
+      "arquivos": [
+        "03_Gestos/turn.png",
+        "04_Teste/Elizeu_A_Maca_de_Pedra_Alta.mp4",
+        "04_Teste/mixapple.wav"
+      ]
+    },
+    {
+      "id": "M08",
+      "grupo": "Movimento",
+      "nome": "Chamar e se aproximar",
+      "status": "Teste",
+      "imagem": "349",
+      "nota": "O líder procura o viajante acima da multidão, ergue a mão, chama e reduz o passo. Baixar o braço antes da conversa. Falta mostrar os dois no mesmo espaço para esclarecer a distância.",
+      "inicio": 330,
+      "fim": 357,
+      "arquivos": [
+        "03_Gestos/edmund.png",
+        "04_Teste/Elizeu_A_Maca_de_Pedra_Alta.mp4",
+        "04_Teste/mixapple.wav"
+      ]
+    },
+    {
+      "id": "M09",
+      "grupo": "Movimento",
+      "nome": "Ler e meditar",
+      "status": "Arquivo",
+      "imagem": "Cavaleiro Le",
+      "nota": "Percorrer as linhas com pequenas inclinações. O polegar segura a página. No close de leitura contínua, manter a folha parada. Animar o vento primeiro na barra do tecido, com amplitude menor perto do pescoço.",
+      "arquivos": [
+        "03_Gestos/Cavaleiro Lendo ao Pôr do Sol(5).gif"
+      ]
+    },
+    {
+      "id": "M10",
+      "grupo": "Movimento",
+      "nome": "Oração e cuidado",
+      "status": "Arquivo",
+      "imagem": "Cavaleiro em",
+      "nota": "Cabeça baixa, mãos juntas, respiração contida. Preservar o silêncio sem cruz no cenário. Para o polimento da espada, apoiar a lâmina antes de passar o pano. Consultar os GIFs originais de oração e limpeza.",
+      "arquivos": [
+        "03_Gestos/Cavaleiro Limpando a Espada ao Pôr do Sol.gif",
+        "03_Gestos/Cavaleiro em oração ao pôr do sol(2).gif"
+      ]
+    },
+    {
+      "id": "C01",
+      "grupo": "Câmera",
+      "nome": "Chegada pelo vale",
+      "status": "Proposta",
+      "imagem": "Pedra_Alta",
+      "nota": "24 mm equivalente. Começar acima da estrada e descer até a altura dos ombros atrás do cavaleiro. O portão cresce à medida que ele se aproxima. Cortar quando a sombra do arco cobrir a capa.",
+      "arquivos": [
+        "02_Lugares/Pedra_Alta.png"
+      ]
+    },
+    {
+      "id": "C02",
+      "grupo": "Câmera",
+      "nome": "Rosto na entrada",
+      "status": "Proposta",
+      "imagem": "1",
+      "nota": "65 mm. Recuar à velocidade do passo em três quartos frontal. Deixar o reflexo do mercado atravessar o aço. Um ruído à direita faz o elmo virar. Cortar pelo olhar para o carregador.",
+      "arquivos": []
+    },
+    {
+      "id": "C03",
+      "grupo": "Câmera",
+      "nome": "Travessia da feira",
+      "status": "Proposta",
+      "imagem": "Rua",
+      "nota": "35 mm. Acompanhar de lado e fazer um arco curto quando ele desvia. Uma coluna em primeiro plano encobre a troca de ângulo. Manter o pé de apoio no mesmo ponto do piso 3D e a multidão em trajetos independentes.",
+      "arquivos": [
+        "02_Lugares/Rua.png",
+        "03_Gestos/Carroca.png"
+      ]
+    },
+    {
+      "id": "C04",
+      "grupo": "Câmera",
+      "nome": "O impacto no chão",
+      "status": "Proposta",
+      "imagem": "80",
+      "nota": "50 mm a um palmo das pedras. Fixar a câmera no primeiro salto. Seguir a rolagem até a bota e deixar a mão entrar por cima. Cortar no toque para o plano de joelho.",
+      "arquivos": []
+    },
+    {
+      "id": "C05",
+      "grupo": "Câmera",
+      "nome": "Na altura da menina",
+      "status": "Proposta",
+      "imagem": "248",
+      "nota": "50 mm à altura dos olhos dela. Manter o eixo entre os dois. Mostrar as duas mãos e a fruta no mesmo plano na transferência. Reservar o close para a reação, com o elmo à esquerda do quadro.",
+      "arquivos": []
+    },
+    {
+      "id": "C06",
+      "grupo": "Câmera",
+      "nome": "De volta à ameaça",
+      "status": "Proposta",
+      "imagem": "402",
+      "nota": "35 mm para apresentar os dois homens. Depois 75 mm sobre o ombro do líder. Quando ele indicar a montanha, mudar o foco da luva para a trilha. Sustentar o silêncio até ouvirmos a corrente.",
+      "arquivos": []
+    },
+    {
+      "id": "D01",
+      "grupo": "Produção",
+      "nome": "Traço e profundidade",
+      "status": "Direção",
+      "imagem": "272",
+      "nota": "LvR Cinematic Flow. Personagens desenhados em 2D sobre cenários com perspectiva 3D. Usar contornos com peso variável, duas massas de sombra, reflexos recortados e retícula discreta. Reservar o vermelho mais vivo para a capa e a maçã.",
+      "arquivos": []
+    },
+    {
+      "id": "D02",
+      "grupo": "Produção",
+      "nome": "Ritmo do desenho",
+      "status": "Direção",
+      "imagem": "314",
+      "nota": "Montar a 24 quadros por segundo. Testar uma pose a cada dois quadros na caminhada e desenhos a cada quadro nos contatos rápidos. Rever arcos do punho, cabeça e quadril. Contar poses distintas separadamente dos quadros exportados.",
+      "inicio": 307,
+      "fim": 329,
+      "arquivos": [
+        "04_Teste/Elizeu_A_Maca_de_Pedra_Alta.mp4",
+        "04_Teste/mixapple.wav"
+      ]
+    },
+    {
+      "id": "D03",
+      "grupo": "Produção",
+      "nome": "Som e diálogo",
+      "status": "Proposta",
+      "imagem": "349",
+      "nota": "Separar vento e feira, passos e placas, fruta no chão, música e voz. Abrir espaço para “Obrigada, senhor!” e “Guerreiro Santificado!”. O teste tem legendas e mix sem dublagem. Gravar as vozes antes de fechar o tempo das bocas.",
+      "arquivos": []
+    },
+    {
+      "id": "D04",
+      "grupo": "Produção",
+      "nome": "Entrega e revisão",
+      "status": "Direção",
+      "imagem": "Botas",
+      "nota": "Ver em velocidade real, sem som e quadro a quadro nos contatos. Checar escala, mão, espada, cruz, eixo e fundo. Testar MP4 H.264, 1280 × 720, 24 fps, yuv420p, AAC e início rápido no iPhone. Recompor em 9:16 para os cortes verticais.",
+      "arquivos": [
+        "02_Lugares/Botas.png"
+      ]
+    },
+    {
+      "id": "D05",
+      "grupo": "Produção",
+      "nome": "Primeira prova de fluidez",
+      "status": "Proposta",
+      "imagem": "117",
+      "nota": "Antes do episódio inteiro, testar três segundos do gesto de ajoelhar. Desenhar contato do pé, descida, apoio, pega e recuperação. Conferir a mesma ação de frente e em perfil na maquete. Aprovar só quando as mãos e a fruta mantiverem contato.",
+      "arquivos": []
+    },
+    {
+      "id": "D06",
+      "grupo": "Produção",
+      "nome": "Como atualizar o acervo",
+      "status": "Direção",
+      "imagem": "-",
+      "nota": "Consultar os códigos da cena no índice. Duplicar a ficha de plano, registrar decisões e guardar a nova versão sem apagar a anterior. Uma proposta só vira definição após aprovação. Priorizar a rotação completa de Elizeu, as mãos, a menina, o líder e a mina.",
+      "arquivos": []
+    }
+  ]
+}

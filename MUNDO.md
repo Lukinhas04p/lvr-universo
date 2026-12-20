@@ -1,0 +1,20 @@
+# LvR Studios • Um mundo, duas histórias
+
+**Decisão do autor** — Elizeu e Ryan Lincon vivem no mesmo mundo. As histórias podem se alternar. Ainda estão em aberto a época relativa, as distâncias, o primeiro encontro e a relação entre as forças sobrenaturais.
+
+## Elizeu • O Guerreiro Santificado
+
+24 anos, 1,82 m. Aço escuro desgastado, capuz por cima do elmo fechado, fenda preta sem olhos visíveis. Manto vermelho rasgado com cruz clara nas costas. Espada com a inscrição “Ainda que eu ande pelo vale”. Fé em Deus, Bíblia, oração e aprendizado. O título antigo na ficha foi substituído. Na aldeia mercantil de Pedra Alta, o líder relata que uma criatura impede o trabalho na mina. Edmund é nome de trabalho. A menina da maçã pertence ao teste de animação.
+
+## Ryan Lincon • Entre Reinos e Ruínas
+
+1,78 m, jovem de aparência de 18 anos, imortal por maldição, pele parda, cabelo loiro com degradê, olhos vermelhos, cicatriz vertical no olho direito, tatuagem no braço esquerdo, preto e vermelho. Na fase da segunda edição, cavanhaque loiro. Conferir o lado anatômico antes de espelhar uma vista. As duas artes do santuário e do olhar servem como referências de luz e expressão. Em caso de divergência, respeitar a fase da HQ e as correções do autor.
+Valéris, as Ruínas do Santuário e a Runa de Valnorath pertencem ao núcleo de Ryan. A runa tem cura e evolução. O Devorador de Nomes é uma ameaça da segunda edição. Não vincular automaticamente a runa à fé de Elizeu ou o Devorador aos demônios. A HQ segue independente da montagem da animação.
+
+## Possibilidade de montagem, ainda em estudo
+
+A mão de Elizeu fecha o fecho da Bíblia. O clique continua sobre o corte para a fivela que Ryan aperta no santuário. Abrir o segundo plano para situar as ruínas. Aqui o som liga as ações sem afirmar simultaneidade. Uma futura prova de ligação física poderia ser a mesma marca de fornecedor num caixote da feira e numa entrega em Valéris. Aprovar primeiro a rota e a época.
+
+## Registro para cada conexão
+
+Anotar obra, episódio e plano, data relativa, lugar, objeto ou notícia, quem já sabe disso, estado antes e depois, evidência e aprovação. Se houver conflito, manter as duas hipóteses separadas até resolver. Evitar que um personagem reaja a algo que ainda não soube.
