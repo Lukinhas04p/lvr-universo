@@ -6,6 +6,12 @@
 
 24 anos, 1,82 m. Aço escuro desgastado, capuz por cima do elmo fechado, fenda preta sem olhos visíveis. Manto vermelho rasgado com cruz clara nas costas. Espada com a inscrição “Ainda que eu ande pelo vale”. Fé em Deus, Bíblia, oração e aprendizado. O título antigo na ficha foi substituído. Na aldeia mercantil de Pedra Alta, o líder relata que uma criatura impede o trabalho na mina. Edmund é nome de trabalho. A menina da maçã pertence ao teste de animação.
 
+### O Demônio do Medo • decisão do autor
+
+Elizeu chega a Pedra Alta e entra na mina sem medo. Mesmo diante da ameaça, permanece firme. O medo só surge quando o demônio assume a forma do irmão de Elizeu e o acusa de não ter conseguido salvá-lo.
+
+A acusação é uma arma do demônio. O destino do irmão, as circunstâncias e a responsabilidade de Elizeu continuam em aberto.
+
 ## Ryan Lincon • Entre Reinos e Ruínas
 
 1,78 m, jovem de aparência de 18 anos, imortal por maldição, pele parda, cabelo loiro com degradê, olhos vermelhos, cicatriz vertical no olho direito, tatuagem no braço esquerdo, preto e vermelho. Na fase da segunda edição, cavanhaque loiro. Conferir o lado anatômico antes de espelhar uma vista. As duas artes do santuário e do olhar servem como referências de luz e expressão. Em caso de divergência, respeitar a fase da HQ e as correções do autor.

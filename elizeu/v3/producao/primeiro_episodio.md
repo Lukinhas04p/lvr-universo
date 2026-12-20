@@ -14,6 +14,20 @@ Proposta de animático. O teaser antecipa a mina. O episódio abre antes desse e
 |41–48 s|Manter a câmera no mineiro. Ele olha para o chão e depois para a praça atrás do guerreiro.|Mineiro — Eu ouvi meu filho me chamar. Quando voltei pra casa, ele estava dormindo.|
 |48–53 s|Cortar para a entrada da mina. Na última batida, segurar o quadro escuro.|Repetir o motivo de três batidas do teaser.|
  
+## Quando Elizeu sente medo • continuidade definida
+
+Elizeu chega a Pedra Alta e entra na mina sem medo. Mesmo diante da ameaça, permanece firme. O medo só surge quando o demônio assume a forma do irmão de Elizeu e o acusa de não ter conseguido salvá-lo.
+
+Na aldeia, quem treme é o mineiro. Elizeu escuta com atenção, respira normalmente e mantém a mão firme. As batidas e a escuridão podem assustar o público. Reservar o primeiro sinal de medo de Elizeu para a acusação na forma do irmão. O teaser é um estudo de montagem e não fixa a ordem desses acontecimentos.
+
+A acusação é uma arma do demônio. O destino do irmão, as circunstâncias e a responsabilidade de Elizeu continuam em aberto.
+
+**Sugestão de fala, ainda em estudo**
+
+> Elizeu… olha pra mim. Você veio salvar essa gente toda… e por que não conseguiu me salvar?
+
+**Sugestão de atuação** — Ao reconhecer o irmão, Elizeu para para ouvir. Na última pergunta, a inspiração falha e os dedos afrouxam no punho da espada. Segurar o silêncio antes da resposta.
+
 ## Continuidade
 A menina fica à direita na entrega. A mão direita de Elizeu segura a fruta. Fixar o lado da trança antes dos closes. Não espelhar o peitoral. O mineiro carrega a lanterna na mão direita. O desenho do Medo e o relato do mineiro são propostas. Não estabelecer simultaneidade com Ryan.
 

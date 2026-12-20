@@ -12,9 +12,9 @@ Elizeu chega à aldeia de mercadores. O líder conta que uma criatura expulsou o
 
 A floresta e a luta contra a Ansiedade pertencem à história anterior. Guardar a relação entre queda, oração e retomada. Na reflexão Quando a alma se cansa, consultar o ritmo da leitura e as pausas do pôr do sol.
 
-## S04 • A pergunta do episódio (Proposta)
+## S04 • O primeiro sinal de medo (Definido)
 
-O que Elizeu faz quando sente o mesmo medo dos mineiros? A mão vacila antes de tocar a lanterna. Ele ora, respira e pede que um mineiro lhe mostre o caminho. Estudar Isaías 41,10 para o desfecho.
+Elizeu chega a Pedra Alta e entra na mina sem medo. Mesmo diante da ameaça, permanece firme. O medo só surge quando o demônio assume a forma do irmão de Elizeu e o acusa de não ter conseguido salvá-lo.
 
 ## P01 • Elizeu (Definido)
 
