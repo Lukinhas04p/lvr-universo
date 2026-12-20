@@ -1,0 +1,20 @@
+{
+  "passo": {
+    "apoios_amostrados": 112,
+    "desvio_maximo_horizontal_mm": 0.0,
+    "altura_minima_barra_mm": 156.184,
+    "folga_sola_mm": [
+      -0.0,
+      0.0
+    ]
+  },
+  "corrida": {
+    "apoios_amostrados": 56,
+    "desvio_maximo_horizontal_mm": 0.001,
+    "altura_minima_barra_mm": 404.832,
+    "folga_sola_mm": [
+      -0.0,
+      0.0
+    ]
+  }
+}

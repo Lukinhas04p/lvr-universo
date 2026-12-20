@@ -1,0 +1,29 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Elizeu • Estudo de movimento</title>
+<style>*{box-sizing:border-box}body{margin:16px auto;padding:0 12px;max-width:1050px;background:#15121c;color:#faedd8;font:16px/1.45 system-ui}h1{font: bold 30px Georgia;margin:8px 0}small{color:#ffa07f;font-weight:700;letter-spacing:2px}section{position:relative}canvas,video{width:100%;display:block}canvas{position:absolute;inset:0;pointer-events:none}button,select,label{background:#30293a;color:inherit;border:1px solid #584959;font:inherit;padding:8px;border-radius:6px;cursor:pointer}button.active,#play{background:#bd3126}input{accent-color:#ed5036}#range{width:100%;height:26px}div,nav{display:flex;gap:6px;flex-wrap:wrap;align-items:center}nav button{flex:auto;font-size:14px}output{font-variant-numeric:tabular-nums;margin-left:auto}p{min-height:48px;margin:12px 0}</style>
+<small>LvR STUDIOS　 /　 VOLUME 03</small><h1>Elizeu • Estudo de movimento</h1>
+<section><video playsinline muted preload="auto" id="v" src="data:video/mp4;base64,MP4"></video><canvas width="1600" height="900" id="c"></canvas></section>
+<input type="range" id="range" min="1" max="1308" value="1" aria-label="Quadro">
+<div><button id="play">Reproduzir</button><button id="prev">−1</button><button id="next">+1</button><select id="rate" aria-label="Velocidade"><option value="1">1×</option><option value="0.5">0,5×</option><option value="0.25">0,25×</option></select><label><input type="checkbox" id="bones"> Anatomia</label><label><input type="checkbox" id="loop"> Repetir plano</label><output id="count"></output></div>
+<p id="tip"></p><nav></nav><p>O azul marca o lado direito do personagem e o dourado, o esquerdo. A linha clara liga pelve, tórax e elmo. Use as setas do teclado ou os botões para avançar quadro a quadro.</p>
+<script>
+const P=POINTS,S=SHOTS,$=s=>document.querySelector(s),v=$('#v'),C=$('#c').getContext('2d'),R=$('#range'),L=$('#loop'),B=$('#bones')
+let q=1,idx=-1
+function show(n){
+q=Math.max(1,Math.min(P.length,n));R.value=q;$('#count').value=q+' / '+P.length
+let j=S.findIndex(a=>q<=a.fim)
+if(idx!==j){idx=j;let a=S[j];$('#tip').textContent=a.nome+'  •  '+a.inicio+'–'+a.fim+'   /   '+a.nota;document.querySelectorAll('nav button').forEach((b,i)=>b.classList.toggle('active',i===j))}
+C.clearRect(0,0,1600,900)
+if(!B.checked)return
+let p=P[q-1];for(let [links,color] of [[[[0,1,2]],'#fff'],[[[1,3,4,5],[0,6,7,8]],'#31e6ff'],[[[1,9,10,11],[0,12,13,14]],'#ffb620']]){
+for(let chain of links){
+for(let w of [11,5]){C.beginPath();C.strokeStyle=w==11?'#171329':color;C.lineWidth=w;chain.forEach(i=>C.lineTo(...p[i]));C.stroke()}
+for(let i of chain){C.beginPath();C.arc(...p[i],9,0,7);C.fillStyle=color;C.fill();C.lineWidth=3;C.strokeStyle='#171329';C.stroke()}}}}
+function go(n){v.pause();show(n);v.currentTime=(q-.8)/24}
+S.forEach((a,i)=>{let b=document.createElement('button');b.textContent=String(i+1).padStart(2,'0')+'  '+a.nome;b.onclick=()=>go(a.inicio);$('nav').append(b)})
+$('#play').onclick=()=>v.paused?v.play():v.pause()
+v.onplay=()=>$('#play').textContent='Pausar';v.onpause=()=>$('#play').textContent='Reproduzir'
+$('#prev').onclick=()=>go(q-1);$('#next').onclick=()=>go(q+1);R.oninput=()=>go(+R.value);B.onchange=()=>show(q);$('#rate').onchange=e=>v.playbackRate=+e.target.value
+window.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();go(q+(e.key=='ArrowLeft'?-1:1))}}
+function tick(){if(!v.paused){let n=Math.floor(v.currentTime*24)+1;if(L.checked&&n>S[idx].fim){n=S[idx].inicio;v.currentTime=(n-1)/24}if(n!==q)show(n)}requestAnimationFrame(tick)}
+v.onended=()=>{if(L.checked){go(S[idx].inicio);v.play()}};show(1);tick()
+</script></html>

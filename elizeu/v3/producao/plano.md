@@ -1,0 +1,11 @@
+# Obra / episódio / cena / plano / versão
+- Intenção visível e mudança emocional
+- Fonte da decisão e estágio de aprovação
+- Referência do gesto e intervalo a 24 fps
+- Enquadramento, eixo, distância, lente, altura, ponto de corte
+- Mão ativa, objeto e posição de entrada / contato / saída
+- Apoio, quadril, direção do olhar, atraso do manto
+- Luz principal, figurantes e continuidade do cenário
+- Fala, respiração, sons, música, silêncio e duração
+- Texto, posição segura e composição em cada formato
+- Defeito, quadro, correção, resultado da revisão e responsável

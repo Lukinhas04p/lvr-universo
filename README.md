@@ -1,8 +1,10 @@
 # LvR Studios • Universo compartilhado
 
-Acervo de produção de **Elizeu — O Guerreiro Santificado** e **Entre Reinos e Ruínas**. Acervo inicial 1.0 com o módulo de Elizeu 2.0.
+Acervo de produção de **Elizeu — O Guerreiro Santificado** e **Entre Reinos e Ruínas**. Biblioteca de Elizeu 3.0 com as edições anteriores preservadas.
 
-**[Elizeu 2.0 • Anatomia, órbita e movimento](elizeu/v2/README.md)** — para novas cenas de Elizeu, consulte primeiro o guia ilustrado, os doze trechos e os estudos de atuação.
+**[Começar aqui • Elizeu 3.0](elizeu/v3/README.md)** — para novas cenas, consultar o guia, os 16 movimentos, os arquivos editáveis e o teaser Três Batidas.
+
+**[Elizeu 2.0 • Anatomia, órbita e movimento](elizeu/v2/README.md)** — versão anterior com as pranchas de identidade visual e estudos de atuação.
 
 Comece por [Mundo e continuidade](MUNDO.md) e [Direção de animação](producao/DIRECAO.md). Confira o [guia de Elizeu](elizeu/05_Producao/Guia.md), as [artes de Ryan](ryan/) e o [índice](elizeu/05_Producao/Indice.json). Para consultar o teste da feira, abra o catálogo HTML localmente ou use o MP4 da pasta elizeu/04_Teste. O PDF está em elizeu/.
 

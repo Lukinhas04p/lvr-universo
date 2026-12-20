@@ -1,0 +1,98 @@
+[
+  {
+    "nome": "Órbita 360°",
+    "inicio": 1,
+    "fim": 144,
+    "nota": "Comparar capuz, placas e cruz a cada oitavo de volta."
+  },
+  {
+    "nome": "Caminhada",
+    "inicio": 145,
+    "fim": 240,
+    "nota": "Conferir contato, transferência de peso, passagem e novo apoio."
+  },
+  {
+    "nome": "Corrida",
+    "inicio": 241,
+    "fim": 312,
+    "nota": "Alternar impulsão, voo e recepção. O tronco toma a frente."
+  },
+  {
+    "nome": "Esquiva",
+    "inicio": 313,
+    "fim": 384,
+    "nota": "Abrir a base antes de levar o peso para o lado."
+  },
+  {
+    "nome": "Recolher",
+    "inicio": 385,
+    "fim": 480,
+    "nota": "Abaixar o centro de massa e levar a mão até a fruta."
+  },
+  {
+    "nome": "Oferecer",
+    "inicio": 481,
+    "fim": 552,
+    "nota": "Estender o braço sem perder o apoio do joelho."
+  },
+  {
+    "nome": "Oração",
+    "inicio": 553,
+    "fim": 636,
+    "nota": "Unir as mãos antes de baixar o elmo e sustentar a pausa."
+  },
+  {
+    "nome": "Leitura",
+    "inicio": 637,
+    "fim": 720,
+    "nota": "Manter o livro apoiado e seguir as linhas com o capacete."
+  },
+  {
+    "nome": "Escuta",
+    "inicio": 721,
+    "fim": 792,
+    "nota": "O elmo se volta para o chamado antes dos ombros."
+  },
+  {
+    "nome": "Salto",
+    "inicio": 793,
+    "fim": 864,
+    "nota": "Flexionar na saída e amortecer o peso ao voltar ao solo."
+  },
+  {
+    "nome": "Corte",
+    "inicio": 865,
+    "fim": 960,
+    "nota": "Antecipar acima da cabeça e concluir o arco à frente do corpo."
+  },
+  {
+    "nome": "Guarda",
+    "inicio": 961,
+    "fim": 1032,
+    "nota": "Erguer o punho e manter a lâmina entre o corpo e a ameaça."
+  },
+  {
+    "nome": "Sinal",
+    "inicio": 1033,
+    "fim": 1092,
+    "nota": "Abrir a palma e segurar a ação."
+  },
+  {
+    "nome": "Recuo",
+    "inicio": 1093,
+    "fim": 1152,
+    "nota": "Ceder espaço ao perigo."
+  },
+  {
+    "nome": "Respirar",
+    "inicio": 1153,
+    "fim": 1224,
+    "nota": "Baixar o elmo e recuperar o fôlego."
+  },
+  {
+    "nome": "Medo",
+    "inicio": 1225,
+    "fim": 1308,
+    "nota": "A mão treme antes da decisão."
+  }
+]
