@@ -1,5 +1,7 @@
 # LvR Studios • Universo compartilhado
 
+**[Banco de vozes de Terras Eternas](vozes/README.md)** · [Catálogo](vozes/catalogo.json) · [Guia de dublagem](vozes/SKILL.md)
+
 **[Direção atual de Elizeu](producao/DIRECAO.md)** — seguir a [ficha original](elizeu/01_Elenco/Elizeu.webp) para o desenho e as proporções. Priorizar atuação fluida e passos naturais, sem batidas metálicas ao andar. Os testes 3D servem para estudar movimento e câmera.
 
 Acervo de produção de **Elizeu — O Guerreiro Santificado** e **Entre Reinos e Ruínas**. Biblioteca de Elizeu 3.0 com as edições anteriores preservadas.

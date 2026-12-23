@@ -1,0 +1,19 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Terras Eternas • Vozes</title>
+<style>
+*{box-sizing:border-box}body{background:#100f11;color:#fff6e7;margin:auto;max-width:1150px;padding:32px 5%;font:16px/1.5 system-ui;color-scheme:dark}header{padding:18px 0;border-top:2px solid #cf373e}b{color:#e65858}small{letter-spacing:2px;font-weight:bold}h1,h2{font-family:Georgia,serif;font-weight:normal;margin:8px 0}h1{font-size:clamp(38px,7vw,72px);line-height:1.15}h2{font-size:27px}p{color:#c9c3be;margin:5px 0 12px}nav,main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:15px}article,select,input{background:#1c1a1e;border:1px solid #413c40;border-radius:10px;padding:14px;color:#fff;font:inherit;min-width:0}article{padding:20px;display:flex;flex-direction:column}article:first-child{border-top:2px solid #d3aa70}a,em{color:#e8c590;font-style:normal}audio{width:100%;margin:auto 0 12px}footer{font-size:14px;color:#c0b7b1}#count{margin:18px 0}a{float:right}input{width:100%}
+</style><header><small><b>LvR STUDIOS</b>　 /　 TERRAS ETERNAS</small><h1>Banco de vozes</h1><p>Pedra Alta · Elenco e referências para dublagem</p></header>
+<nav><input type=search id=q placeholder="Buscar voz, personagem ou timbre" aria-label="Buscar voz"><select aria-label="Categoria" id=cat><option value="">Todas as categorias</option></select></nav>
+<p id=count aria-live=polite></p><main></main><p>Ryan Lincon aguarda uma referência oficial. As amostras V01 a V08 usam o mesmo anúncio de feira.</p>
+<script>
+const data=/*DADOS*/,q=document.querySelector('#q'),cat=document.querySelector('#cat'),main=document.querySelector('main'),norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+for(let c of new Set(data.map(r=>r.categoria)))cat.add(new Option(c,c))
+function show(){main.querySelectorAll('audio').forEach(a=>a.pause());main.replaceChildren();for(let r of data){
+if(cat.value&&cat.value!=r.categoria||!norm([r.id,r.nome,r.uso,r.timbre,r.categoria,r.estado].join(' ')).includes(norm(q.value.trim())))continue;
+let e=document.createElement('article');main.append(e);
+function tag(el,t){let x=document.createElement(el);x.textContent=t;e.append(x);return x}
+tag('em',r.id+'  ·  '+r.categoria);tag('h2',r.nome);tag('p',r.timbre);tag('p',r.uso);
+let a=tag('audio','');a.controls=true;a.preload='metadata';a.src=r.src||r.arquivo;a.setAttribute('aria-label',r.nome);a.onplay=()=>main.querySelectorAll('audio').forEach(b=>{if(a!==b)b.pause()});
+let f=tag('footer',r.estado),l=document.createElement('a');l.href=a.src;l.download=r.id+'.mp3';l.textContent='Baixar MP3';f.append(l)}
+document.querySelector('#count').textContent=main.children.length+' de '+data.length+' referências'}
+q.oninput=cat.onchange=show;show()
+</script></html>

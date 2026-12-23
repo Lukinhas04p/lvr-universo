@@ -1,0 +1,247 @@
+[
+  {
+    "id": "ELZ01",
+    "categoria": "Oficiais",
+    "nome": "Elizeu",
+    "timbre": "Grave, jovem, sereno. Firme ao confrontar e íntimo na oração.",
+    "uso": "Exclusivo de Elizeu. Usar o tratamento aprovado. A voz alternativa gerada foi descartada.",
+    "estado": "Oficial",
+    "arquivo": "audio/ELZ01.mp3",
+    "fonte": "CapCut • versão 1 tratada",
+    "intervalos_s": [
+      [
+        0,
+        48.36
+      ]
+    ],
+    "sha256": "774273e09a316ea58a49f72ed1ed893654cb05b817fb92506f38eecad320a60c"
+  },
+  {
+    "id": "V01",
+    "categoria": "Secundárias",
+    "nome": "Mercador das maçãs",
+    "timbre": "Projeção forte, ritmo ágil, chamada bem articulada.",
+    "uso": "Feira de Pedra Alta. Usar a primeira chamada quando a banca entrar em quadro.",
+    "estado": "Sugestão",
+    "arquivo": "audio/V01.mp3",
+    "fonte": "Teste da feira • 23/12/2026",
+    "intervalos_s": [
+      [
+        0,
+        8.835
+      ]
+    ],
+    "sha256": "3bad7008692ade67422b871160728cc701cdeeb3ba29a639adce198169598917"
+  },
+  {
+    "id": "V02",
+    "categoria": "Figurantes",
+    "nome": "Feirante jovem",
+    "timbre": "Leve, descontraído, vogais abertas e animadas.",
+    "uso": "Outra banca, mensageiro ou carregador. Separar da primeira chamada.",
+    "estado": "Sugestão",
+    "arquivo": "audio/V02.mp3",
+    "fonte": "Teste da feira • 23/12/2026",
+    "intervalos_s": [
+      [
+        8.835,
+        18.19
+      ]
+    ],
+    "sha256": "e584d25550edf1b871149b0365ba100782725ced61afb29568a98e9e455280a6"
+  },
+  {
+    "id": "V03",
+    "categoria": "Reutilizáveis",
+    "nome": "Guarda do portão",
+    "timbre": "Grave, pausado, próximo e bem definido.",
+    "uso": "Guarda, sentinela ou viajante reservado.",
+    "estado": "Sugestão",
+    "arquivo": "audio/V03.mp3",
+    "fonte": "Teste da feira • 23/12/2026",
+    "intervalos_s": [
+      [
+        18.19,
+        28.76
+      ]
+    ],
+    "sha256": "a906def0b1688bda2dec77151c4778965945dbbedfc8091463582d587dad1fc2"
+  },
+  {
+    "id": "V04",
+    "categoria": "Reutilizáveis",
+    "nome": "Veterano da aldeia",
+    "timbre": "Voz cheia, madura, respiração perceptível e projeção longa.",
+    "uso": "Ancião, capitão ou artesão experiente.",
+    "estado": "Sugestão",
+    "arquivo": "audio/V04.mp3",
+    "fonte": "Teste da feira • 23/12/2026",
+    "intervalos_s": [
+      [
+        28.76,
+        40.49
+      ]
+    ],
+    "sha256": "69a176979078d7ddf95746a965b82d73471cec9c41a8c4bba946ab292d47b058"
+  },
+  {
+    "id": "V05",
+    "categoria": "Sobrenaturais",
+    "nome": "Sussurro da mina",
+    "timbre": "Rouquidão intensa, sopro e mudanças de intensidade.",
+    "uso": "Demônio ou fantasma próximo. A palavra “Venham” funciona isolada.",
+    "estado": "Sugestão",
+    "arquivo": "audio/V05.mp3",
+    "fonte": "Teste da feira • 23/12/2026",
+    "intervalos_s": [
+      [
+        40.49,
+        54.22
+      ]
+    ],
+    "sha256": "bd8acb37b10edacfd8aeb94d2d52f1712a8ee8f535174e1f23d16e0c2c2a33cc"
+  },
+  {
+    "id": "V06",
+    "categoria": "Sobrenaturais",
+    "nome": "Voz das profundezas",
+    "timbre": "Muito grave, ressonante, com pausas extensas.",
+    "uso": "Monstro, guardião antigo ou entidade distante. Testar a segunda chamada isolada.",
+    "estado": "Sugestão",
+    "arquivo": "audio/V06.mp3",
+    "fonte": "Teste da feira • 23/12/2026",
+    "intervalos_s": [
+      [
+        54.22,
+        70.22
+      ]
+    ],
+    "sha256": "fd997f9050d59e82b1ecc971d13b2be7260277bd0ceacd531d01c284741cfeb6"
+  },
+  {
+    "id": "V07",
+    "categoria": "Secundárias",
+    "nome": "Mãe da menina",
+    "timbre": "Feminina, acolhedora e clara, com pausas naturais.",
+    "uso": "Mãe na feira. O texto disponível é uma chamada de venda.",
+    "estado": "Sugestão",
+    "arquivo": "audio/V07.mp3",
+    "fonte": "Teste da feira • 23/12/2026",
+    "intervalos_s": [
+      [
+        70.22,
+        82.36
+      ]
+    ],
+    "sha256": "8d052d04428d04bd21d9cb106b72c40807bc16cf664d3135ecb911f7ab31b72a"
+  },
+  {
+    "id": "V08",
+    "categoria": "Secundárias",
+    "nome": "Menina da maçã",
+    "timbre": "Infantil, aguda, alegre e rápida.",
+    "uso": "Menina da feira. Manter distinta da voz do túnel.",
+    "estado": "Sugestão",
+    "arquivo": "audio/V08.mp3",
+    "fonte": "Teste da feira • 23/12/2026",
+    "intervalos_s": [
+      [
+        82.36,
+        94.56
+      ]
+    ],
+    "sha256": "10f779bfb92d6f982818cf6d91c51afa7aa3945a5bb0e0c71a58577d19dd5780"
+  },
+  {
+    "id": "M01",
+    "categoria": "Secundárias",
+    "nome": "Thomas",
+    "timbre": "Masculina, espontânea, tom de brincadeira que passa a alerta.",
+    "uso": "Primeiro mineiro.",
+    "estado": "Usada no episódio",
+    "arquivo": "audio/M01.mp3",
+    "fonte": "Diálogos da mina • arquivo de vozes",
+    "intervalos_s": [
+      [
+        0,
+        4.16
+      ],
+      [
+        7.16,
+        12
+      ],
+      [
+        13.87,
+        15.3
+      ]
+    ],
+    "sha256": "de50b1cb5098d4838a8a078977861bf43dfbf85afd30ccf7613172b86c169acb"
+  },
+  {
+    "id": "M02",
+    "categoria": "Secundárias",
+    "nome": "Companheiro de Thomas",
+    "timbre": "Grave, madura e contida.",
+    "uso": "Segundo mineiro. Reutilização indicada pelo autor para o líder dos mercadores.",
+    "estado": "Usada no episódio",
+    "arquivo": "audio/M02.mp3",
+    "fonte": "Diálogos da mina • arquivo de vozes",
+    "intervalos_s": [
+      [
+        4.16,
+        7.16
+      ],
+      [
+        12.8,
+        13.87
+      ],
+      [
+        15.3,
+        16.4
+      ],
+      [
+        18.62,
+        22.1
+      ]
+    ],
+    "sha256": "cb21a1a5ddc6e750fce27ba212c193a6472bfab145bd3979becca4676fefedf3"
+  },
+  {
+    "id": "M03",
+    "categoria": "Sobrenaturais",
+    "nome": "Chamado no túnel",
+    "timbre": "Suave, vulnerável, quase sussurrada.",
+    "uso": "Manifestação ouvida por Thomas. Aplicar o eco apenas na mixagem.",
+    "estado": "Usada no episódio",
+    "arquivo": "audio/M03.mp3",
+    "fonte": "Diálogos da mina • arquivo de vozes",
+    "intervalos_s": [
+      [
+        12,
+        12.8
+      ],
+      [
+        16.4,
+        18.62
+      ]
+    ],
+    "sha256": "2990a58ed1037cb16bffbf82d870f34bf8e54a59821085919dbaa09773adfdf8"
+  },
+  {
+    "id": "N01",
+    "categoria": "Narração",
+    "nome": "Narrador de Terras Eternas",
+    "timbre": "Grave e cadenciado.",
+    "uso": "Abertura aprovada. Faixa isolada da montagem, pode conter resíduos de ambiente.",
+    "estado": "Usada na abertura",
+    "arquivo": "audio/N01.mp3",
+    "fonte": "Prólogo sincronizado",
+    "intervalos_s": [
+      [
+        0,
+        90
+      ]
+    ],
+    "sha256": "e5263a4865701d342d5a4491fb230fe99384c4e7b5df68ba11db23e39a1c8ff0"
+  }
+]
