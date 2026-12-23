@@ -1,5 +1,7 @@
 # LvR Studios • Universo compartilhado
 
+**Antes de produzir ou revisar um vídeo de Terras Eternas**, ler a [direção de produção](producao/DIRECAO.md). Planejar a alternância entre ilustrações, atuação em motion comic, 2,5D, movimento 3D e animação quadro a quadro. Conferir as falas disponíveis e ouvir a mixagem exportada. A referência de ritmo para o YouTube é 50% de ilustração e atmosfera, 35% de atuação sutil e 15% de animação elaborada.
+
 **[Banco de vozes de Terras Eternas](vozes/README.md)** · [Catálogo](vozes/catalogo.json) · [Guia de dublagem](vozes/SKILL.md)
 
 **[Direção atual de Elizeu](producao/DIRECAO.md)** — seguir a [ficha original](elizeu/01_Elenco/Elizeu.webp) para o desenho e as proporções. Priorizar atuação fluida e passos naturais, sem batidas metálicas ao andar. Os testes 3D servem para estudar movimento e câmera.
