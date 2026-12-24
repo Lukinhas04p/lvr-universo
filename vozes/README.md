@@ -1,6 +1,6 @@
 # Terras Eternas • Banco de vozes
 
-Abra [index.html](index.html) em uma cópia local para buscar, ouvir e baixar os áudios. No GitHub, os códigos abaixo levam aos MP3. [Catálogo em JSON](catalogo.json) · [Instruções de produção](SKILL.md).
+Abra [index.html](index.html) em uma cópia local para buscar, ouvir e baixar os áudios. No GitHub, os códigos abaixo levam aos áudios. [Catálogo em JSON](catalogo.json) · [Instruções de produção](SKILL.md).
 
 Cada código representa uma referência sonora. Uma mesma pessoa pode interpretar vários papéis. Os nomes sugeridos são provisórios. Ryan Lincon aguarda a voz do autor.
 
@@ -10,7 +10,13 @@ V01 a V08 seguem a ordem do teste da feira. Nas oito gravações, o texto é o a
 
 | Ouvir | Referência | Decisão | Aplicação |
 |---|---|---|---|
-| [ELZ01](audio/ELZ01.mp3) | Elizeu | Oficial | Exclusivo de Elizeu. Usar o tratamento aprovado. A voz alternativa gerada foi descartada. |
+| [ELZ01_REF](audio/ELZ01_REF.m4a) | Elizeu | Oficial | Referência principal para todas as falas de Elizeu, inclusive diálogos com a menina, orações e narrações. Não substituir por outra voz. |
+
+## Arquivo de Elizeu
+
+| Ouvir | Referência | Decisão | Aplicação |
+|---|---|---|---|
+| [ELZ01](audio/ELZ01.mp3) | Elizeu | Histórico | Gravação anterior. Antes de reutilizar uma fala, compare com ELZ01_REF, a referência oficial atual. |
 
 ## Secundárias
 

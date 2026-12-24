@@ -1,11 +1,28 @@
 [
   {
-    "id": "ELZ01",
+    "id": "ELZ01_REF",
     "categoria": "Oficiais",
     "nome": "Elizeu",
-    "timbre": "Grave, jovem, sereno. Firme ao confrontar e íntimo na oração.",
-    "uso": "Exclusivo de Elizeu. Usar o tratamento aprovado. A voz alternativa gerada foi descartada.",
+    "timbre": "Amostra original aprovada pelo autor em 24/12/2026, sem efeitos adicionais.",
+    "uso": "Referência principal para todas as falas de Elizeu, inclusive diálogos com a menina, orações e narrações. Não substituir por outra voz.",
     "estado": "Oficial",
+    "arquivo": "audio/ELZ01_REF.m4a",
+    "fonte": "copy_562F9098-B2F9-4C8E-AF9C-C9194FF471D8.mp4 • áudio AAC original",
+    "intervalos_s": [
+      [
+        0,
+        7.962
+      ]
+    ],
+    "sha256": "3818c24d8f875a6e2e1f04e390e91ee5eb9d52f2a1aa3189bb210a437812e3ca"
+  },
+  {
+    "id": "ELZ01",
+    "categoria": "Arquivo de Elizeu",
+    "nome": "Elizeu",
+    "timbre": "Grave, jovem, sereno. Firme ao confrontar e íntimo na oração.",
+    "uso": "Gravação anterior. Antes de reutilizar uma fala, compare com ELZ01_REF, a referência oficial atual.",
+    "estado": "Histórico",
     "arquivo": "audio/ELZ01.mp3",
     "fonte": "CapCut • versão 1 tratada",
     "intervalos_s": [
