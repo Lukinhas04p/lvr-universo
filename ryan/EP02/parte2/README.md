@@ -1,0 +1,6 @@
+# Terras Eternas • Ryan Lincon • O refúgio
+Continuação isolada, após os 161 segundos de Ryan_EP02_Dublado. Duração 156 s, 1280×720 a 24 fps. Montagem legendada com música original e efeitos. Sem narrador ou voz substituta. Aguardando as novas falas de Lucas para Ryan. A gravação RYN01_REF é a referência de timbre, com falas da introdução apenas.
+
+O autor definiu a imortalidade como maldição anterior ao cristal. Ryan não envelhece, morre e retorna ao refúgio após um intervalo variável, às vezes de dias. O cristal dá conhecimento, exceto o ocultado por magia. O rio abaixo do refúgio continua sem casas. Valéris distante. Terminar com Ryan descansando na árvore, sem visita real. A vela, o pão, a estimativa de três dias, o livro da ponte e o coelho são propostas de roteiro para este corte. O tempo não obedece a uma fórmula definida.
+
+Os tempos do SRT e da pauta começam em zero neste segmento. Para remontar, usar bash render.sh com Python, NumPy, SciPy, OpenCV, Pillow, FFmpeg e Montserrat no caminho indicado em film.py. As matrizes das artes são 0 a 4, em duas colunas por três linhas. As fontes MP3 são cópias de trabalho para o repositório. O corte original foi mixado com WAV. Não há rig corporal ou voz sintetizada de Ryan.
