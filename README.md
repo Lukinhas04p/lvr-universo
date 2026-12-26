@@ -18,6 +18,14 @@ A cada cena, copie [a ficha de plano](elizeu/05_Producao/Novo_plano.md) para pro
 
 Execute `python3 producao/verificar.py` para verificar as referências e os intervalos dos planos do teste. A revisão artística segue o guia de direção. O acervo inicial contém estudos 2D e um teste de montagem. Modelos 3D definitivos, poses intermediárias e a localização relativa dos dois núcleos continuam em desenvolvimento.
 
-## Vídeo da feira
+## Episódios concluídos • Elizeu
+
+| Episódio | Duração | Última cena |
+| --- | --- | --- |
+| [01 • O Medo de Pedra Alta](producao/elizeu/EP01/README.md) | 17min28s | Acampamento diante da cachoeira, Salmo 121 e céu estrelado |
+
+Consultar a ficha do episódio antes de continuar a história. Ela registra a ordem dos acontecimentos, o que cada personagem sabe e as questões em aberto.
+
+## Vídeo da feira (teste de animação)
 
 O [MP4 para assistir](elizeu/04_Teste/Elizeu_A_Maca_de_Pedra_Alta.mp4) foi recomprimido para envio, com os mesmos 420 quadros a 24 fps, resolução de 1280 × 720 e áudio original. Para edição, recupere o arquivo original sem perdas adicionais executando `python3 elizeu/04_Teste/original/restaurar.py` ou `py elizeu/04_Teste/original/restaurar.py` no Windows. O script junta as duas partes, verifica a integridade e salva o MP4 na pasta original.
