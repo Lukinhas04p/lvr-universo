@@ -4,7 +4,7 @@ import json,hashlib,base64,sys
 root=Path(__file__).resolve().parent
 data=json.loads((root/'catalogo.json').read_text('utf8'))
 assert len({r['id'] for r in data})==len(data)
-md=['# Terras Eternas • Banco de vozes','', 'Abra [index.html](index.html) em uma cópia local para buscar, ouvir e baixar os áudios. No GitHub, os códigos abaixo levam aos áudios. [Catálogo em JSON](catalogo.json) · [Instruções de produção](SKILL.md).','', 'Cada código representa uma referência sonora. Uma mesma pessoa pode interpretar vários papéis. Os nomes sugeridos são provisórios. Ryan Lincon aguarda a voz do autor.','', 'V01 a V08 seguem a ordem do teste da feira. Nas oito gravações, o texto é o anúncio das maçãs, peras, uvas e mel. A frase “Venham” aparece no início. Para outras falas, gravar com a voz correspondente.','']
+md=['# Terras Eternas • Banco de vozes','', 'Abra [index.html](index.html) em uma cópia local para buscar, ouvir e baixar os áudios. No GitHub, os códigos abaixo levam aos áudios. [Catálogo em JSON](catalogo.json) · [Instruções de produção](SKILL.md).','', 'Cada código representa uma referência sonora. Uma mesma pessoa pode interpretar vários papéis. Os nomes sugeridos são provisórios. Ryan Lincon tem a referência oficial RYN01_REF.','', 'V01 a V08 seguem a ordem do teste da feira. Nas oito gravações, o texto é o anúncio das maçãs, peras, uvas e mel. A frase “Venham” aparece no início. Para outras falas, gravar com a voz correspondente.','']
 for cat in dict.fromkeys(r['categoria'] for r in data):
  md+=['## '+cat,'','| Ouvir | Referência | Decisão | Aplicação |','|---|---|---|---|']
  for r in data:

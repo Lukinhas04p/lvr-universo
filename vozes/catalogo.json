@@ -17,6 +17,23 @@
     "sha256": "3818c24d8f875a6e2e1f04e390e91ee5eb9d52f2a1aa3189bb210a437812e3ca"
   },
   {
+    "id": "RYN01_REF",
+    "categoria": "Oficiais",
+    "nome": "Ryan Lincon",
+    "timbre": "Voz original enviada pelo autor em 26/12/2026. Jovem, grave, próxima, humor seco.",
+    "uso": "Voz oficial de Ryan. 14 falas do EP02. Usar os cortes em ryan/EP02/voz.py e preservar o áudio original.",
+    "estado": "Oficial",
+    "arquivo": "audio/RYN01_REF.m4a",
+    "fonte": "copy_FBCFB905-C400-4B66-B33E-B42A3AFAAA34.mp4 • AAC original",
+    "intervalos_s": [
+      [
+        0,
+        40.006
+      ]
+    ],
+    "sha256": "c43ab3a63b3653c237a518f8c944ccb656aadfa45a0ff79d724d72a1dd4e9f55"
+  },
+  {
     "id": "ELZ01",
     "categoria": "Arquivo de Elizeu",
     "nome": "Elizeu",

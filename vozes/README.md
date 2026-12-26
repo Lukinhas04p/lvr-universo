@@ -2,7 +2,7 @@
 
 Abra [index.html](index.html) em uma cópia local para buscar, ouvir e baixar os áudios. No GitHub, os códigos abaixo levam aos áudios. [Catálogo em JSON](catalogo.json) · [Instruções de produção](SKILL.md).
 
-Cada código representa uma referência sonora. Uma mesma pessoa pode interpretar vários papéis. Os nomes sugeridos são provisórios. Ryan Lincon aguarda a voz do autor.
+Cada código representa uma referência sonora. Uma mesma pessoa pode interpretar vários papéis. Os nomes sugeridos são provisórios. Ryan Lincon tem a referência oficial RYN01_REF.
 
 V01 a V08 seguem a ordem do teste da feira. Nas oito gravações, o texto é o anúncio das maçãs, peras, uvas e mel. A frase “Venham” aparece no início. Para outras falas, gravar com a voz correspondente.
 
@@ -11,6 +11,7 @@ V01 a V08 seguem a ordem do teste da feira. Nas oito gravações, o texto é o a
 | Ouvir | Referência | Decisão | Aplicação |
 |---|---|---|---|
 | [ELZ01_REF](audio/ELZ01_REF.m4a) | Elizeu | Oficial | Referência principal para todas as falas de Elizeu, inclusive diálogos com a menina, orações e narrações. Não substituir por outra voz. |
+| [RYN01_REF](audio/RYN01_REF.m4a) | Ryan Lincon | Oficial | Voz oficial de Ryan. 14 falas do EP02. Usar os cortes em ryan/EP02/voz.py e preservar o áudio original. |
 
 ## Arquivo de Elizeu
 
