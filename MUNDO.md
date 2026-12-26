@@ -4,7 +4,7 @@
 
 ## Elizeu • O Guerreiro Santificado
 
-24 anos, 1,82 m. Aço escuro desgastado, capuz por cima do elmo fechado, fenda preta sem olhos visíveis. Manto vermelho rasgado com cruz clara nas costas. Espada com a inscrição “Ainda que eu ande pelo vale”. Fé em Deus, Bíblia, oração e aprendizado. O título antigo na ficha foi substituído. Na aldeia mercantil de Pedra Alta, o líder relata que uma criatura impede o trabalho na mina. Edmund é nome de trabalho. A menina da maçã pertence ao teste de animação.
+24 anos, 1,82 m. Aço escuro desgastado, capuz por cima do elmo fechado, fenda preta sem olhos visíveis. Manto vermelho rasgado com cruz clara nas costas. Espada com a inscrição “Ainda que eu ande pelo vale”. Fé em Deus, Bíblia, oração e aprendizado. O título antigo na ficha foi substituído. Na aldeia mercantil de Pedra Alta, o líder relata que uma criatura impede o trabalho na mina. Edmund é nome de trabalho. A menina das maçãs, antes presente no teste de animação, integra a história do [EP01 — O Medo de Pedra Alta](producao/elizeu/EP01/README.md). É filha do mineiro que voltou para buscar Thomás. Os dois morreram. Elizeu derrotou a criatura e entregou a casinha de madeira à família. Ao fim do episódio está acampado na montanha diante da cachoeira.
 
 ### O Demônio do Medo • decisão do autor
 
