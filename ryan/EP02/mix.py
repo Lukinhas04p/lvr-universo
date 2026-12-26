@@ -33,6 +33,8 @@ for f,a,b,h in [(400,2,55,.062),(145,46,145,.05),(90,132,146,.23),(560,148,161,.
 for at in [75.6,78.4,79.2,81.7,82.6,93.6,94.8,96.7,100.35,128,129.5,143.9]:
  x=sg.sosfilt(sg.butter(2,1300,fs=S,output='sos'),rng.standard_normal((k(.54),2)),axis=0)
  add(x*np.hanning(len(x))[:,None]**3,at,.16)
+from voz import dub
+dub(mix,read,k,add,np)
 wav.write('mix.wav',S,(np.tanh(mix*1.4)*31500).astype('int16'))
 def stamp(t):
  return '00:%02d:%02d,%03d'%(t//60,t%60,round(t*1000)%1000)

@@ -8,3 +8,6 @@ Leia README.md nesta pasta e, na raiz, MUNDO.md, producao/DIRECAO.md e vozes/cat
 Use timeline.py para recuperar cortes, falas e tempos. Inspecione os quadros de cada plano, incluindo início e fim, cicatriz direita e tatuagem esquerda. Não espelhe o personagem. Para luta, prepare distância, antecipação, contato e reação. Preserve a posição da espada, direção dos golpes e desgaste. Os JPG antigos ajudam a montar a ação, mas a ficha atual prevalece. Ouça individualmente as falas, teste a mixagem no corte exportado e revise a sincronia das legendas. Identifique o que foi realmente animado.
 
 Pare no despertar na versão de introdução. Próxima parte depende da orientação do autor. Não invente explicação para o retorno, datas relativas, poderes ou encontro de protagonistas. Preserve versões e não avance a HQ.
+
+## Orientação do autor em 26/12/2026
+A voz oficial de Ryan é RYN01_REF, em vozes/audio/RYN01_REF.m4a. Conferir voz.py para as 14 tomadas. Ao criar planos contíguos, comparar com elenco/Ryan.webp e os closes de arte/Combate.webp. Verificar cabelo com degradê escuro, cavanhaque e bigode loiros, pele parda, olhos vermelhos, argolas, cicatriz e lado da tatuagem, inclusive nas cenas de ação. Manter o 3D existente neste trecho. O autor quer avaliar outros métodos nos próximos trechos.
