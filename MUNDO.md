@@ -24,3 +24,6 @@ A mão de Elizeu fecha o fecho da Bíblia. O clique continua sobre o corte para 
 ## Registro para cada conexão
 
 Anotar obra, episódio e plano, data relativa, lugar, objeto ou notícia, quem já sabe disso, estado antes e depois, evidência e aprovação. Se houver conflito, manter as duas hipóteses separadas até resolver. Evitar que um personagem reaja a algo que ainda não soube.
+
+## Continuidade da adaptação • Ryan EP02
+Ao final do episódio 2 (adaptação audiovisual), Ryan já consumiu o cristal, cuja energia concede conhecimento do mundo com exceção do que é ocultado por magia. Sua imortalidade vem de uma maldição anterior. O refúgio nas montanhas, com cachoeira, é marcado pela Árvore do Ciclo e ainda não é reino. O rei Calean IV, de Valéris, luta contra a Facção da Cinza e aceitou que Ryan escolha um grupo pequeno e aja com autonomia. A promessa de ouro, terras e materiais foi aceita. Ryan passa a noite em Valéris, após conhecer a atendente adulta Lysandra e vencer uma briga de taverna sem matar ninguém. O próximo episódio e a primeira missão permanecem em aberto. Consulte [o elenco](ryan/EP02/elenco/EP02_Biblia.md). Nomes e detalhes novos de figurantes são propostas da adaptação, sujeitos à revisão do autor.

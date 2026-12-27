@@ -1,0 +1,284 @@
+1
+00:00:02,700 --> 00:00:06,259
+RYAN: Uma oferta bastante generosa, Majestade.
+
+2
+00:00:06,903 --> 00:00:10,374
+RYAN: Admito que conseguiu despertar meu interesse.
+
+3
+00:00:10,904 --> 00:00:13,566
+RYAN: Muito bem. Temos um acordo.
+
+4
+00:00:13,955 --> 00:00:16,731
+RYAN: Mas eu também tenho algumas condições.
+
+5
+00:00:17,271 --> 00:00:18,011
+CALEAN: Condições?
+
+6
+00:00:18,791 --> 00:00:19,381
+CALEAN: Eu o escuto.
+
+7
+00:00:19,921 --> 00:00:25,701
+RYAN: Aceito missões, desde que tenha liberdade para decidir como executá-las.
+
+8
+00:00:26,053 --> 00:00:28,550
+RYAN: Nunca fui muito bom em obedecer.
+
+9
+00:00:29,100 --> 00:00:31,640
+CALEAN: Cada capitão de Valéris recebe sua missão.
+
+10
+00:00:32,310 --> 00:00:34,710
+CALEAN: A maneira de cumpri-la cabe a ele.
+
+11
+00:00:35,950 --> 00:00:37,400
+CALEAN: Você também será um capitão.
+
+12
+00:00:37,940 --> 00:00:38,696
+RYAN: Capitão?
+
+13
+00:00:39,046 --> 00:00:44,060
+RYAN: Espero que não esteja pensando em colocar um exército inteiro sob meu comando.
+
+14
+00:00:44,590 --> 00:00:50,842
+RYAN: Prefiro um grupo pequeno, com pessoas competentes e de minha confiança.
+
+15
+00:00:51,372 --> 00:00:57,926
+RYAN: Um homem preparado vale mais do que cem que precisam receber ordens para pensar.
+
+16
+00:00:58,476 --> 00:01:00,086
+CALEAN: Escolha poucos homens, então.
+
+17
+00:01:00,366 --> 00:01:01,616
+CALEAN: Contanto que sejam capazes.
+
+18
+00:01:02,746 --> 00:01:03,716
+CALEAN: Terá essa liberdade.
+
+19
+00:01:04,306 --> 00:01:06,136
+CALEAN: Os recursos estarão à sua disposição.
+
+20
+00:01:06,766 --> 00:01:08,066
+CALEAN: Parta quando estiver pronto.
+
+21
+00:01:08,626 --> 00:01:13,813
+RYAN: Excelente. Parece que finalmente encontramos algo em que concordamos.
+
+22
+00:01:14,343 --> 00:01:19,512
+RYAN: Agora, se me permite, tenho assuntos de extrema importância para resolver.
+
+23
+00:01:21,042 --> 00:01:23,058
+RYAN: Preciso encontrar uma taverna.
+
+24
+00:01:34,488 --> 00:01:38,124
+RYAN: Um hidromel, por gentileza. Do melhor que tiver.
+
+25
+00:01:38,664 --> 00:01:40,094
+LYSANDRA: O melhor da casa.
+
+26
+00:01:40,564 --> 00:01:42,144
+LYSANDRA: Você está esperando alguém?
+
+27
+00:01:42,694 --> 00:01:46,619
+RYAN: Até agora, estava esperando apenas uma bebida.
+
+28
+00:01:47,115 --> 00:01:52,578
+RYAN: Mas confesso que a noite acaba de ficar mais interessante.
+
+29
+00:01:53,138 --> 00:01:56,648
+LYSANDRA: Você fala assim com todas as mulheres que servem hidromel?
+
+30
+00:01:57,218 --> 00:01:58,543
+RYAN: Ryan. Ryan Lincon.
+
+31
+00:01:58,934 --> 00:02:03,929
+RYAN: E qual seria o nome da responsável pelo melhor atendimento de Valéris?
+
+32
+00:02:04,489 --> 00:02:06,049
+LYSANDRA: Meu nome é Lysandra.
+
+33
+00:02:06,599 --> 00:02:12,390
+RYAN: Costuma fazer tantas perguntas aos seus clientes ou devo me sentir privilegiado?
+
+34
+00:02:12,960 --> 00:02:17,050
+LYSANDRA: Só faço perguntas aos sujeitos que parecem esconder uma boa história.
+
+35
+00:02:17,610 --> 00:02:19,170
+LYSANDRA: Você parece perigoso.
+
+36
+00:02:19,720 --> 00:02:22,522
+RYAN: Perigoso, eu? Que injustiça.
+
+37
+00:02:22,924 --> 00:02:28,569
+RYAN: Estou sentado, pagando minhas bebidas e apreciando uma ótima companhia.
+
+38
+00:02:29,099 --> 00:02:33,155
+RYAN: A propósito, você sempre trabalha até tão tarde?
+
+39
+00:02:33,725 --> 00:02:35,465
+LYSANDRA: Até o último cliente ir embora.
+
+40
+00:02:35,945 --> 00:02:36,415
+LYSANDRA: Por quê?
+
+41
+00:02:36,975 --> 00:02:42,661
+RYAN: Seria uma pena terminar uma noite tão agradável sem conhecer um pouco mais sobre você.
+
+42
+00:02:48,961 --> 00:02:51,301
+LYSANDRA: Roderic, deixe o rapaz em paz.
+
+43
+00:02:51,671 --> 00:02:53,551
+LYSANDRA: Ele está pagando pela bebida.
+
+44
+00:02:54,121 --> 00:02:57,821
+RYAN: Ora, cavalheiros… há tantas mesas disponíveis.
+
+45
+00:02:58,078 --> 00:03:00,302
+RYAN: Por que escolheram justamente a minha?
+
+46
+00:03:02,332 --> 00:03:04,145
+RYAN: Não estou procurando confusão.
+
+47
+00:03:04,426 --> 00:03:07,807
+RYAN: Hoje foi um dia surpreendentemente produtivo.
+
+48
+00:03:09,337 --> 00:03:12,638
+RYAN: Olhe, estou tentando causar uma boa impressão.
+
+49
+00:03:12,928 --> 00:03:14,606
+RYAN: Vocês poderiam colaborar.
+
+50
+00:03:17,536 --> 00:03:19,261
+RYAN: Ah… meu hidromel.
+
+51
+00:03:20,441 --> 00:03:22,258
+RYAN: Agora ficou pessoal.
+
+52
+00:03:25,788 --> 00:03:28,082
+RYAN: Vamos, um de cada vez.
+
+53
+00:03:28,527 --> 00:03:31,717
+RYAN: Tenham um pouco de consideração pelo mobiliário.
+
+54
+00:03:34,147 --> 00:03:36,706
+RYAN: Por favor, cuidado com a mesa!
+
+55
+00:03:37,105 --> 00:03:41,943
+RYAN: Eu ainda pretendo sair daqui com dinheiro suficiente para outra bebida.
+
+56
+00:03:45,743 --> 00:03:46,803
+LYSANDRA: Pelos deuses!
+
+57
+00:03:47,193 --> 00:03:48,333
+LYSANDRA: Minha taverna!
+
+58
+00:03:48,903 --> 00:03:53,483
+LYSANDRA: Você acabou com três homens sem derrubar a própria cadeira.
+
+59
+00:03:54,043 --> 00:03:57,373
+RYAN: Costumam ser sempre tão hospitaleiros por aqui?
+
+60
+00:03:57,903 --> 00:04:01,584
+RYAN: Quanto aos estragos, pode acrescentar à minha conta.
+
+61
+00:04:01,933 --> 00:04:04,280
+RYAN: Recentemente consegui um emprego.
+
+62
+00:04:04,850 --> 00:04:05,720
+LYSANDRA: Emprego?
+
+63
+00:04:06,150 --> 00:04:07,450
+LYSANDRA: Espero que pague bem.
+
+64
+00:04:08,000 --> 00:04:12,835
+RYAN: Então… onde estávamos antes dessa pequena interrupção?
+
+65
+00:04:13,395 --> 00:04:14,515
+LYSANDRA: Estou fechando.
+
+66
+00:04:14,885 --> 00:04:16,355
+LYSANDRA: Minha casa fica logo ali.
+
+67
+00:04:16,985 --> 00:04:17,915
+LYSANDRA: Quer me acompanhar?
+
+68
+00:04:18,475 --> 00:04:25,103
+RYAN: Sua casa? Bem, seria indelicado da minha parte recusar um convite tão gentil.
+
+69
+00:04:40,933 --> 00:04:43,579
+RYAN: Ah… que noite interessante.
+
+70
+00:04:44,109 --> 00:04:46,157
+RYAN: Bom… chega de diversão.
+
+71
+00:04:47,587 --> 00:04:48,807
+RYAN: É hora de agir.
+

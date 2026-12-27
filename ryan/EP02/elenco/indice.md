@@ -25,3 +25,6 @@ Referências em [parte3](../parte3/README.md). Usar apenas as tomadas especifica
 - Campeão • primeira interpretação em parte5/campeao.mp3. O elmo permanece fechado, com pluma branca. Ao se render, ergue a mão aberta. O nome não foi estabelecido.
 - Rei de Valéris • parte5/rei.mp3, voz da revisão aprovada da parte 3. Ordena a retirada sem revelar suas intenções.
 - Soldados • parte5/soldado.mp3 e guarda.mp3. Usar os cortes e tempos em mix.py.
+
+## Encerramento do EP02 • parte 7
+Consultar a [bíblia atualizada de todo o elenco](EP02_Biblia.md) para aparências, idades, adereços, personalidades, fontes visuais e vocais, com a nova [ficha de Lysandra](Lysandra.png). Os registros anteriores são históricos. O rei é Calean IV. A voz oficial de Ryan permanece RYN01_REF.

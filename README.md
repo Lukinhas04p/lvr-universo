@@ -29,3 +29,6 @@ Consultar a ficha do episódio antes de continuar a história. Ela registra a or
 ## Vídeo da feira (teste de animação)
 
 O [MP4 para assistir](elizeu/04_Teste/Elizeu_A_Maca_de_Pedra_Alta.mp4) foi recomprimido para envio, com os mesmos 420 quadros a 24 fps, resolução de 1280 × 720 e áudio original. Para edição, recupere o arquivo original sem perdas adicionais executando `python3 elizeu/04_Teste/original/restaurar.py` ou `py elizeu/04_Teste/original/restaurar.py` no Windows. O script junta as duas partes, verifica a integridade e salva o MP4 na pasta original.
+
+## Ryan Lincon • episódio 2
+[Roteiro e produção do episódio](ryan/EP02/README.md) · [Bíblia de personagens e referências](ryan/EP02/elenco/EP02_Biblia.md) · [Parte final](ryan/EP02/parte7/README.md). O primeiro arco de Ryan termina com o acordo para enfrentar a Facção da Cinza e o amanhecer em Valéris.

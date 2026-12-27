@@ -1,0 +1,428 @@
+[
+  [
+    2.7,
+    6.259,
+    "RYAN",
+    "Uma oferta bastante generosa, Majestade."
+  ],
+  [
+    6.903,
+    10.374,
+    "RYAN",
+    "Admito que conseguiu despertar meu interesse."
+  ],
+  [
+    10.904,
+    13.566,
+    "RYAN",
+    "Muito bem. Temos um acordo."
+  ],
+  [
+    13.955,
+    16.731,
+    "RYAN",
+    "Mas eu também tenho algumas condições."
+  ],
+  [
+    17.271,
+    18.011,
+    "CALEAN",
+    "Condições?"
+  ],
+  [
+    18.791,
+    19.381,
+    "CALEAN",
+    "Eu o escuto."
+  ],
+  [
+    19.921,
+    25.701,
+    "RYAN",
+    "Aceito missões, desde que tenha liberdade para decidir como executá-las."
+  ],
+  [
+    26.053,
+    28.55,
+    "RYAN",
+    "Nunca fui muito bom em obedecer."
+  ],
+  [
+    29.1,
+    31.64,
+    "CALEAN",
+    "Cada capitão de Valéris recebe sua missão."
+  ],
+  [
+    32.31,
+    34.71,
+    "CALEAN",
+    "A maneira de cumpri-la cabe a ele."
+  ],
+  [
+    35.95,
+    37.4,
+    "CALEAN",
+    "Você também será um capitão."
+  ],
+  [
+    37.94,
+    38.696,
+    "RYAN",
+    "Capitão?"
+  ],
+  [
+    39.046,
+    44.06,
+    "RYAN",
+    "Espero que não esteja pensando em colocar um exército inteiro sob meu comando."
+  ],
+  [
+    44.59,
+    50.842,
+    "RYAN",
+    "Prefiro um grupo pequeno, com pessoas competentes e de minha confiança."
+  ],
+  [
+    51.372,
+    57.926,
+    "RYAN",
+    "Um homem preparado vale mais do que cem que precisam receber ordens para pensar."
+  ],
+  [
+    58.476,
+    60.086,
+    "CALEAN",
+    "Escolha poucos homens, então."
+  ],
+  [
+    60.366,
+    61.616,
+    "CALEAN",
+    "Contanto que sejam capazes."
+  ],
+  [
+    62.746,
+    63.716,
+    "CALEAN",
+    "Terá essa liberdade."
+  ],
+  [
+    64.306,
+    66.136,
+    "CALEAN",
+    "Os recursos estarão à sua disposição."
+  ],
+  [
+    66.766,
+    68.066,
+    "CALEAN",
+    "Parta quando estiver pronto."
+  ],
+  [
+    68.626,
+    73.813,
+    "RYAN",
+    "Excelente. Parece que finalmente encontramos algo em que concordamos."
+  ],
+  [
+    74.343,
+    79.512,
+    "RYAN",
+    "Agora, se me permite, tenho assuntos de extrema importância para resolver."
+  ],
+  [
+    81.042,
+    83.058,
+    "RYAN",
+    "Preciso encontrar uma taverna."
+  ],
+  [
+    94.488,
+    98.124,
+    "RYAN",
+    "Um hidromel, por gentileza. Do melhor que tiver."
+  ],
+  [
+    98.664,
+    100.094,
+    "LYSANDRA",
+    "O melhor da casa."
+  ],
+  [
+    100.564,
+    102.144,
+    "LYSANDRA",
+    "Você está esperando alguém?"
+  ],
+  [
+    102.694,
+    106.619,
+    "RYAN",
+    "Até agora, estava esperando apenas uma bebida."
+  ],
+  [
+    107.115,
+    112.578,
+    "RYAN",
+    "Mas confesso que a noite acaba de ficar mais interessante."
+  ],
+  [
+    113.138,
+    116.648,
+    "LYSANDRA",
+    "Você fala assim com todas as mulheres que servem hidromel?"
+  ],
+  [
+    117.218,
+    118.543,
+    "RYAN",
+    "Ryan. Ryan Lincon."
+  ],
+  [
+    118.934,
+    123.929,
+    "RYAN",
+    "E qual seria o nome da responsável pelo melhor atendimento de Valéris?"
+  ],
+  [
+    124.489,
+    126.049,
+    "LYSANDRA",
+    "Meu nome é Lysandra."
+  ],
+  [
+    126.599,
+    132.39,
+    "RYAN",
+    "Costuma fazer tantas perguntas aos seus clientes ou devo me sentir privilegiado?"
+  ],
+  [
+    132.96,
+    137.05,
+    "LYSANDRA",
+    "Só faço perguntas aos sujeitos que parecem esconder uma boa história."
+  ],
+  [
+    137.61,
+    139.17,
+    "LYSANDRA",
+    "Você parece perigoso."
+  ],
+  [
+    139.72,
+    142.522,
+    "RYAN",
+    "Perigoso, eu? Que injustiça."
+  ],
+  [
+    142.924,
+    148.569,
+    "RYAN",
+    "Estou sentado, pagando minhas bebidas e apreciando uma ótima companhia."
+  ],
+  [
+    149.099,
+    153.155,
+    "RYAN",
+    "A propósito, você sempre trabalha até tão tarde?"
+  ],
+  [
+    153.725,
+    155.465,
+    "LYSANDRA",
+    "Até o último cliente ir embora."
+  ],
+  [
+    155.945,
+    156.415,
+    "LYSANDRA",
+    "Por quê?"
+  ],
+  [
+    156.975,
+    162.661,
+    "RYAN",
+    "Seria uma pena terminar uma noite tão agradável sem conhecer um pouco mais sobre você."
+  ],
+  [
+    168.961,
+    171.301,
+    "LYSANDRA",
+    "Roderic, deixe o rapaz em paz."
+  ],
+  [
+    171.671,
+    173.551,
+    "LYSANDRA",
+    "Ele está pagando pela bebida."
+  ],
+  [
+    174.121,
+    177.821,
+    "RYAN",
+    "Ora, cavalheiros… há tantas mesas disponíveis."
+  ],
+  [
+    178.078,
+    180.302,
+    "RYAN",
+    "Por que escolheram justamente a minha?"
+  ],
+  [
+    182.332,
+    184.145,
+    "RYAN",
+    "Não estou procurando confusão."
+  ],
+  [
+    184.426,
+    187.807,
+    "RYAN",
+    "Hoje foi um dia surpreendentemente produtivo."
+  ],
+  [
+    189.337,
+    192.638,
+    "RYAN",
+    "Olhe, estou tentando causar uma boa impressão."
+  ],
+  [
+    192.928,
+    194.606,
+    "RYAN",
+    "Vocês poderiam colaborar."
+  ],
+  [
+    197.536,
+    199.261,
+    "RYAN",
+    "Ah… meu hidromel."
+  ],
+  [
+    200.441,
+    202.258,
+    "RYAN",
+    "Agora ficou pessoal."
+  ],
+  [
+    205.788,
+    208.082,
+    "RYAN",
+    "Vamos, um de cada vez."
+  ],
+  [
+    208.527,
+    211.717,
+    "RYAN",
+    "Tenham um pouco de consideração pelo mobiliário."
+  ],
+  [
+    214.147,
+    216.706,
+    "RYAN",
+    "Por favor, cuidado com a mesa!"
+  ],
+  [
+    217.105,
+    221.943,
+    "RYAN",
+    "Eu ainda pretendo sair daqui com dinheiro suficiente para outra bebida."
+  ],
+  [
+    225.743,
+    226.803,
+    "LYSANDRA",
+    "Pelos deuses!"
+  ],
+  [
+    227.193,
+    228.333,
+    "LYSANDRA",
+    "Minha taverna!"
+  ],
+  [
+    228.903,
+    233.483,
+    "LYSANDRA",
+    "Você acabou com três homens sem derrubar a própria cadeira."
+  ],
+  [
+    234.043,
+    237.373,
+    "RYAN",
+    "Costumam ser sempre tão hospitaleiros por aqui?"
+  ],
+  [
+    237.903,
+    241.584,
+    "RYAN",
+    "Quanto aos estragos, pode acrescentar à minha conta."
+  ],
+  [
+    241.933,
+    244.28,
+    "RYAN",
+    "Recentemente consegui um emprego."
+  ],
+  [
+    244.85,
+    245.72,
+    "LYSANDRA",
+    "Emprego?"
+  ],
+  [
+    246.15,
+    247.45,
+    "LYSANDRA",
+    "Espero que pague bem."
+  ],
+  [
+    248.0,
+    252.835,
+    "RYAN",
+    "Então… onde estávamos antes dessa pequena interrupção?"
+  ],
+  [
+    253.395,
+    254.515,
+    "LYSANDRA",
+    "Estou fechando."
+  ],
+  [
+    254.885,
+    256.355,
+    "LYSANDRA",
+    "Minha casa fica logo ali."
+  ],
+  [
+    256.985,
+    257.915,
+    "LYSANDRA",
+    "Quer me acompanhar?"
+  ],
+  [
+    258.475,
+    265.103,
+    "RYAN",
+    "Sua casa? Bem, seria indelicado da minha parte recusar um convite tão gentil."
+  ],
+  [
+    280.933,
+    283.579,
+    "RYAN",
+    "Ah… que noite interessante."
+  ],
+  [
+    284.109,
+    286.157,
+    "RYAN",
+    "Bom… chega de diversão."
+  ],
+  [
+    287.587,
+    288.807,
+    "RYAN",
+    "É hora de agir."
+  ]
+]

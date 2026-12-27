@@ -11,3 +11,6 @@ Pare no despertar na versão de introdução. Próxima parte depende da orienta�
 
 ## Orientação do autor em 26/12/2026
 A voz oficial de Ryan é RYN01_REF, em vozes/audio/RYN01_REF.m4a. Conferir voz.py para as 14 tomadas. Ao criar planos contíguos, comparar com elenco/Ryan.webp e os closes de arte/Combate.webp. Verificar cabelo com degradê escuro, cavanhaque e bigode loiros, pele parda, olhos vermelhos, argolas, cicatriz e lado da tatuagem, inclusive nas cenas de ação. Manter o 3D existente neste trecho. O autor quer avaliar outros métodos nos próximos trechos.
+
+## Atualização de continuidade após parte 7
+Antes de criar novas cenas, consultar [bíblia do elenco](elenco/EP02_Biblia.md), [parte 6](parte6/README.md) e [parte 7](parte7/README.md). Manter o símbolo da Árvore do Ciclo e o timbre de Ryan. Consultar e preservar as referências visuais dos personagens recorrentes. A guerra está encaminhada, mas a primeira missão e o grupo ainda não foram definidos. Não avançar a história da HQ nem fixar o próximo episódio sem decisão do autor.
