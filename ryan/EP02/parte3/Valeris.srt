@@ -1,0 +1,245 @@
+1
+00:00:06,790 --> 00:00:09,640
+NARRADOR
+Em Terras Eternas, até quem nunca viu Valéris
+
+2
+00:00:09,640 --> 00:00:11,450
+NARRADOR
+conhece a sua moeda.
+
+3
+00:00:11,870 --> 00:00:14,050
+NARRADOR
+A cada maré, o porto recebia
+
+4
+00:00:14,050 --> 00:00:16,470
+NARRADOR
+sal, seda e especiarias.
+
+5
+00:00:16,700 --> 00:00:19,650
+NARRADOR
+Ao meio-dia, já se podia atravessar a praça
+
+6
+00:00:19,650 --> 00:00:22,070
+NARRADOR
+sem pôr os pés no chão.
+
+7
+00:00:22,230 --> 00:00:25,680
+NARRADOR
+Bastava que a multidão escolhesse o rumo.
+
+8
+00:00:25,980 --> 00:00:28,750
+NARRADOR
+De cada carga que passava pelos portões,
+
+9
+00:00:28,750 --> 00:00:30,970
+NARRADOR
+o rei recebia uma parte.
+
+10
+00:00:31,170 --> 00:00:35,870
+NARRADOR
+Com o ouro, ergueu a fortaleza mais alta do reino.
+
+11
+00:00:36,370 --> 00:00:39,920
+NARRADOR
+Depois, mandou elevar o trono.
+
+12
+00:00:43,192 --> 00:00:44,510
+MENSAGEIRO
+Majestade!
+
+13
+00:00:44,510 --> 00:00:46,096
+MENSAGEIRO
+Dizem no cais que um rapaz loiro
+
+14
+00:00:46,096 --> 00:00:48,288
+MENSAGEIRO
+venceu o guardião de Valnorath!
+
+15
+00:00:49,102 --> 00:00:51,630
+REI DE VALÉRIS
+No cais, um peixe ganha um palmo
+
+16
+00:00:51,630 --> 00:00:54,271
+REI DE VALÉRIS
+a cada vez que muda de boca.
+
+17
+00:00:54,271 --> 00:00:56,125
+REI DE VALÉRIS
+Quem viu o combate?
+
+18
+00:00:56,542 --> 00:00:58,042
+MENSAGEIRO
+Meu irmão, senhor.
+
+19
+00:00:58,042 --> 00:01:00,812
+MENSAGEIRO
+Ele levou o rapaz de barco até a garganta.
+
+20
+00:01:00,946 --> 00:01:03,263
+MENSAGEIRO
+Na volta, ouviu um estrondo.
+
+21
+00:01:03,263 --> 00:01:05,417
+MENSAGEIRO
+Abriu-se uma fenda na encosta.
+
+22
+00:01:05,702 --> 00:01:08,404
+MENSAGEIRO
+Pela fenda, viu o loiro de pé,
+
+23
+00:01:08,404 --> 00:01:10,913
+MENSAGEIRO
+e o guardião caído aos pés dele.
+
+24
+00:01:11,538 --> 00:01:13,595
+REI DE VALÉRIS
+E viu o rapaz sair?
+
+25
+00:01:14,162 --> 00:01:15,546
+MENSAGEIRO
+Não, senhor.
+
+26
+00:01:15,546 --> 00:01:18,546
+MENSAGEIRO
+A montanha desabou logo depois.
+
+27
+00:01:19,404 --> 00:01:23,212
+MENSAGEIRO
+Mas ontem o mesmo rapaz voltou ao cais.
+
+28
+00:01:23,475 --> 00:01:25,042
+MENSAGEIRO
+Foi pagar a travessia.
+
+29
+00:01:25,042 --> 00:01:27,292
+MENSAGEIRO
+Meu irmão tinha levado ele a crédito.
+
+30
+00:01:28,360 --> 00:01:30,000
+REI DE VALÉRIS
+Escapa de uma montanha
+
+31
+00:01:30,000 --> 00:01:32,596
+REI DE VALÉRIS
+e volta pra acertar uma dívida.
+
+32
+00:01:32,596 --> 00:01:35,146
+REI DE VALÉRIS
+Isso, sim, me custa acreditar.
+
+33
+00:01:35,818 --> 00:01:37,953
+REI DE VALÉRIS
+Que brasão ele usava?
+
+34
+00:01:38,482 --> 00:01:41,165
+MENSAGEIRO
+Uma árvore dentro de um círculo, senhor.
+
+35
+00:01:41,165 --> 00:01:42,876
+MENSAGEIRO
+Ele trazia no peito.
+
+36
+00:01:43,608 --> 00:01:47,384
+REI DE VALÉRIS
+Capitão, leve o barqueiro aos ourives.
+
+37
+00:01:47,384 --> 00:01:49,732
+REI DE VALÉRIS
+Que ele desenhe o que viu.
+
+38
+00:01:49,732 --> 00:01:52,856
+REI DE VALÉRIS
+E descubra quem ainda usa esse selo.
+
+39
+00:01:53,510 --> 00:01:57,070
+CAPITÃO
+Devo trazê-lo sob escolta, majestade?
+
+40
+00:01:57,402 --> 00:02:01,784
+REI DE VALÉRIS
+Se eu quisesse um prisioneiro, mandaria a guarda.
+
+41
+00:02:01,784 --> 00:02:04,436
+REI DE VALÉRIS
+Convide-o para a minha mesa.
+
+42
+00:02:04,741 --> 00:02:07,291
+REI DE VALÉRIS
+Quero saber como ele venceu.
+
+43
+00:02:07,291 --> 00:02:10,707
+REI DE VALÉRIS
+E se há mais alguém capaz de fazer o mesmo.
+
+44
+00:02:16,570 --> 00:02:19,000
+CAPITÃO
+O velho ourives reconheceu a árvore
+
+45
+00:02:19,000 --> 00:02:20,980
+CAPITÃO
+das Ruínas do Círculo.
+
+46
+00:02:21,130 --> 00:02:23,250
+CAPITÃO
+Disse que o caminho começa aqui.
+
+47
+00:02:23,250 --> 00:02:25,010
+CAPITÃO
+Por onde se sobe?
+
+48
+00:02:38,220 --> 00:02:41,410
+CAPITÃO
+Venho em nome do rei de Valéris.
+
+49
+00:02:42,280 --> 00:02:45,810
+CAPITÃO
+Foi você que venceu o guardião de Valnorath?
+

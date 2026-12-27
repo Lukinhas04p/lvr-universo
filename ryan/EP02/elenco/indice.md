@@ -6,5 +6,11 @@ Frio, brincalhão e calculista. A provocação nasce do que acabou de acontecer.
 Ver ../quadros/13.jpg e 14.jpg. Colossal, elmo fechado, aço escuro, runas douradas, espada e núcleo solar único. Neste corte o núcleo enfraquece após golpes. Voz de trabalho do líder mercador reinterpretada, grave e com reverberação. Não é o personagem líder nem a amostra V06.
 ## Narrador
 Voz de narrador brasileiro do acervo Sound, nova interpretação. Elizeu é citado, não fala. Sua voz continua ELZ01_REF.
-## Próximas entradas
-Registrar nome, fase, papel, fonte visual, traços e lados anatômicos, voz, arquivo e aprovação. Rei e moradores aguardam desenvolvimento com o autor.
+## Valéris • parte 3 • propostas de adaptação
+Referências em [parte3](../parte3/README.md). Usar apenas as tomadas especificadas em mix.py. Arquivos de voz são interpretações de trabalho, sem substituir os timbres oficiais do autor.
+
+- Rei de Valéris • 1.png e 2.png. Soberano orgulhoso de meia-idade. Cabelo escuro penteado para trás com têmporas prateadas, barba preta bem aparada, armadura dourada, manto azul com arminho, coroa alta, trono de leque. Voz coroa.mp3 a 89%. Sem nome definido nesta cena. Não apresentar a rainha.
+- Mensageiro do cais • 1.png. Jovem ruivo de cabelo cacheado e sardas, túnica ferrugem, correia verde. Irmão do barqueiro. Voz men.mp3 a 104%.
+- Barqueiro • 5.png. Homem mais velho, cabelos grisalhos, barba, túnica castanha. Testemunha do guardião caído. Sem fala neste trecho.
+- Capitão da guarda • 2.png e 4.png. Cabeça raspada, pele morena escura, sem barba, armadura prateada com ouro, capa azul e sol da coroa. Voz knight.mp3, usar somente o corte final, excluindo a sílaba espúria antes da pergunta. Não usar a árvore no uniforme.
+- Narrador • nar.mp3. Mesmo timbre da apresentação de Pedra Alta.
