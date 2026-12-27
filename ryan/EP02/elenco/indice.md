@@ -19,3 +19,9 @@ Referências em [parte3](../parte3/README.md). Usar apenas as tomadas especifica
 - Rei de Valéris • A nova interpretação de Ryan_EP02_Parte3_Voz_do_Rei.mp4 foi aprovada pelo autor. Priorizar parte4/rei_aprovado.mp3 e o timbre voice_6b2c1e68d1dc8191b06780762d445cdb para a continuidade. Nova interpretação em parte4/king.mp3. Não usar o primeiro teste de coroa.mp3 como referência.
 - Ryan • voz do autor em parte4/ryan.m4a, sem mudança da referência RYN01_REF. Fase da tarde com capuz vermelho e graveto, conferindo os dois lados do corpo com a ficha oficial.
 - Campeão do rei • armadura fechada de aço escuro com bordas douradas, pluma branca no elmo, espada longa. Base em parte4/3.png, 4.png e 5.png. Sem fala até aqui. Nome a confirmar. Não confundir com o guardião de Valnorath, com o capitão ou com Elizeu.
+
+## O duelo • parte 5
+- Ryan • voz original do autor em parte5/ryan.m4a. A espada continua no refúgio. Ele usa só o graveto e vence por rendição.
+- Campeão • primeira interpretação em parte5/campeao.mp3. O elmo permanece fechado, com pluma branca. Ao se render, ergue a mão aberta. O nome não foi estabelecido.
+- Rei de Valéris • parte5/rei.mp3, voz da revisão aprovada da parte 3. Ordena a retirada sem revelar suas intenções.
+- Soldados • parte5/soldado.mp3 e guarda.mp3. Usar os cortes e tempos em mix.py.
