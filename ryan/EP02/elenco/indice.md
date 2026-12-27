@@ -9,8 +9,13 @@ Voz de narrador brasileiro do acervo Sound, nova interpretação. Elizeu é cita
 ## Valéris • parte 3 • propostas de adaptação
 Referências em [parte3](../parte3/README.md). Usar apenas as tomadas especificadas em mix.py. Arquivos de voz são interpretações de trabalho, sem substituir os timbres oficiais do autor.
 
-- Rei de Valéris • 1.png e 2.png. Soberano orgulhoso de meia-idade. Cabelo escuro penteado para trás com têmporas prateadas, barba preta bem aparada, armadura dourada, manto azul com arminho, coroa alta, trono de leque. Voz coroa.mp3 a 89%. Sem nome definido nesta cena. Não apresentar a rainha.
+- Rei de Valéris • 1.png e 2.png. Soberano orgulhoso de meia-idade. Cabelo escuro penteado para trás com têmporas prateadas, barba preta bem aparada, armadura dourada, manto azul com arminho, coroa alta, trono de leque. Voz inicial coroa.mp3 substituída pelo corte aprovado, ver parte 4. Sem nome definido nesta cena. Não apresentar a rainha.
 - Mensageiro do cais • 1.png. Jovem ruivo de cabelo cacheado e sardas, túnica ferrugem, correia verde. Irmão do barqueiro. Voz men.mp3 a 104%.
 - Barqueiro • 5.png. Homem mais velho, cabelos grisalhos, barba, túnica castanha. Testemunha do guardião caído. Sem fala neste trecho.
 - Capitão da guarda • 2.png e 4.png. Cabeça raspada, pele morena escura, sem barba, armadura prateada com ouro, capa azul e sol da coroa. Voz knight.mp3, usar somente o corte final, excluindo a sílaba espúria antes da pergunta. Não usar a árvore no uniforme.
 - Narrador • nar.mp3. Mesmo timbre da apresentação de Pedra Alta.
+
+## Valéris • parte 4
+- Rei de Valéris • A nova interpretação de Ryan_EP02_Parte3_Voz_do_Rei.mp4 foi aprovada pelo autor. Priorizar parte4/rei_aprovado.mp3 e o timbre voice_6b2c1e68d1dc8191b06780762d445cdb para a continuidade. Nova interpretação em parte4/king.mp3. Não usar o primeiro teste de coroa.mp3 como referência.
+- Ryan • voz do autor em parte4/ryan.m4a, sem mudança da referência RYN01_REF. Fase da tarde com capuz vermelho e graveto, conferindo os dois lados do corpo com a ficha oficial.
+- Campeão do rei • armadura fechada de aço escuro com bordas douradas, pluma branca no elmo, espada longa. Base em parte4/3.png, 4.png e 5.png. Sem fala até aqui. Nome a confirmar. Não confundir com o guardião de Valnorath, com o capitão ou com Elizeu.

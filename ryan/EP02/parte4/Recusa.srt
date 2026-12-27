@@ -1,0 +1,595 @@
+1
+00:00:01,180 --> 00:00:02,440
+RYAN
+Fui eu.
+
+2
+00:00:02,440 --> 00:00:03,650
+RYAN
+Por quê?
+
+3
+00:00:03,650 --> 00:00:05,800
+RYAN
+Ele deixou alguma dívida?
+
+4
+00:00:06,170 --> 00:00:07,730
+CAPITÃO
+Não.
+
+5
+00:00:07,730 --> 00:00:09,550
+CAPITÃO
+O rei quer conhecer o homem
+
+6
+00:00:09,550 --> 00:00:11,780
+CAPITÃO
+que derrotou o guardião.
+
+7
+00:00:13,000 --> 00:00:16,060
+RYAN
+Ah… o rei de Valéris.
+
+8
+00:00:16,060 --> 00:00:19,600
+RYAN
+Estava me perguntando quanto tempo levaria
+
+9
+00:00:19,600 --> 00:00:22,700
+RYAN
+até essa história chegar aos ouvidos dele.
+
+10
+00:00:23,660 --> 00:00:26,090
+CAPITÃO
+O senhor é o convidado de honra
+
+11
+00:00:26,090 --> 00:00:27,910
+CAPITÃO
+no jantar de amanhã.
+
+12
+00:00:28,810 --> 00:00:30,940
+RYAN
+Um convite para jantar?
+
+13
+00:00:30,940 --> 00:00:32,550
+RYAN
+Que gentileza.
+
+14
+00:00:32,550 --> 00:00:35,540
+RYAN
+Diga a Sua Majestade que agradeço,
+
+15
+00:00:35,540 --> 00:00:37,300
+RYAN
+mas já tenho planos.
+
+16
+00:00:38,170 --> 00:00:41,000
+CAPITÃO
+Posso perguntar que planos são esses?
+
+17
+00:00:41,480 --> 00:00:42,550
+RYAN
+Quais?
+
+18
+00:00:42,550 --> 00:00:45,250
+RYAN
+Bom… terminar de comer essa maçã,
+
+19
+00:00:45,250 --> 00:00:47,100
+RYAN
+consertar uma cerca
+
+20
+00:00:47,100 --> 00:00:48,900
+RYAN
+e, se tudo correr bem,
+
+21
+00:00:48,900 --> 00:00:52,100
+RYAN
+não fazer absolutamente mais nada.
+
+22
+00:00:52,100 --> 00:00:53,940
+RYAN
+Escute, cavaleiro.
+
+23
+00:00:53,940 --> 00:00:56,330
+RYAN
+Não tenho nada contra você.
+
+24
+00:00:56,330 --> 00:00:59,100
+RYAN
+Está apenas cumprindo suas ordens.
+
+25
+00:00:59,100 --> 00:01:01,970
+RYAN
+Mas conheço o suficiente do seu rei
+
+26
+00:01:01,970 --> 00:01:04,350
+RYAN
+para saber que, quando ele convida
+
+27
+00:01:04,350 --> 00:01:05,940
+RYAN
+alguém para a mesa,
+
+28
+00:01:05,940 --> 00:01:09,850
+RYAN
+geralmente já decidiu o que vai querer em troca.
+
+29
+00:01:09,850 --> 00:01:12,800
+RYAN
+E eu gosto bastante da minha liberdade.
+
+30
+00:01:13,790 --> 00:01:17,290
+CAPITÃO
+Se preferir, direi que o encontrei de partida.
+
+31
+00:01:17,940 --> 00:01:21,120
+RYAN
+Não. Não precisa inventar uma desculpa.
+
+32
+00:01:21,120 --> 00:01:23,940
+RYAN
+Pode dizer exatamente o que eu disse.
+
+33
+00:01:23,940 --> 00:01:26,320
+RYAN
+Ah, e mais uma coisa…
+
+34
+00:01:26,320 --> 00:01:29,750
+RYAN
+Se ele perguntar quem, em sã consciência,
+
+35
+00:01:29,750 --> 00:01:33,010
+RYAN
+recusaria um convite do rei de Valéris…
+
+36
+00:01:33,010 --> 00:01:34,820
+RYAN
+diga que encontrou um.
+
+37
+00:01:34,820 --> 00:01:36,150
+RYAN
+Boa viagem.
+
+38
+00:01:36,150 --> 00:01:38,100
+RYAN
+E cuidado com a descida.
+
+39
+00:01:38,100 --> 00:01:40,740
+RYAN
+As pedras estão escorregadias.
+
+40
+00:01:40,740 --> 00:01:43,250
+RYAN
+Hum… sujeito educado.
+
+41
+00:01:43,250 --> 00:01:46,750
+RYAN
+Trabalha pro homem errado, mas é educado.
+
+42
+00:01:48,180 --> 00:01:50,960
+CAPITÃO
+Majestade, encontrei o rapaz.
+
+43
+00:01:50,960 --> 00:01:54,070
+CAPITÃO
+Ele agradeceu o convite, mas não virá.
+
+44
+00:01:54,830 --> 00:01:56,420
+REI DE VALÉRIS
+Não virá?
+
+45
+00:01:56,420 --> 00:01:58,210
+REI DE VALÉRIS
+E o que pode haver de mais urgente
+
+46
+00:01:58,210 --> 00:02:00,030
+REI DE VALÉRIS
+que sentar à minha mesa?
+
+47
+00:02:00,660 --> 00:02:01,690
+CAPITÃO
+Perguntei.
+
+48
+00:02:01,690 --> 00:02:04,490
+CAPITÃO
+Disse que precisava consertar uma cerca.
+
+49
+00:02:05,090 --> 00:02:06,650
+REI DE VALÉRIS
+Uma cerca…
+
+50
+00:02:06,650 --> 00:02:09,100
+REI DE VALÉRIS
+Capitão, reúna os homens.
+
+51
+00:02:09,100 --> 00:02:11,350
+REI DE VALÉRIS
+Se ele não vem à minha mesa,
+
+52
+00:02:11,350 --> 00:02:13,240
+REI DE VALÉRIS
+eu vou à porta dele.
+
+53
+00:02:13,620 --> 00:02:16,950
+CAPITÃO
+Senhor, ele não parecia ter medo.
+
+54
+00:02:17,570 --> 00:02:20,560
+REI DE VALÉRIS
+Quero ver se sustenta a recusa diante de mim.
+
+55
+00:02:21,910 --> 00:02:25,100
+RYAN
+Finalmente… um pouco de paz.
+
+56
+00:02:25,100 --> 00:02:26,500
+RYAN
+Espera aí…
+
+57
+00:02:26,500 --> 00:02:29,160
+RYAN
+Cavalos? A essa hora?
+
+58
+00:02:29,160 --> 00:02:32,320
+RYAN
+Um… dois… três…
+
+59
+00:02:32,320 --> 00:02:34,860
+RYAN
+Ah, pelo amor de Deus.
+
+60
+00:02:34,860 --> 00:02:36,690
+RYAN
+Eu recusei um jantar
+
+61
+00:02:36,690 --> 00:02:39,200
+RYAN
+e o homem trouxe o reino inteiro.
+
+62
+00:02:42,350 --> 00:02:43,600
+RYAN
+Majestade!
+
+63
+00:02:43,600 --> 00:02:46,060
+RYAN
+Se soubesse que vinha tanta gente,
+
+64
+00:02:46,060 --> 00:02:48,350
+RYAN
+teria plantado mais alface!
+
+65
+00:02:50,070 --> 00:02:51,840
+REI DE VALÉRIS
+Cuidado, rapaz.
+
+66
+00:02:51,840 --> 00:02:54,600
+REI DE VALÉRIS
+Já tolerei o bastante do seu desrespeito.
+
+67
+00:02:55,490 --> 00:02:57,310
+RYAN
+Desrespeito?
+
+68
+00:02:57,310 --> 00:02:58,720
+RYAN
+Curioso…
+
+69
+00:02:58,720 --> 00:03:01,170
+RYAN
+Mandei meus agradecimentos,
+
+70
+00:03:01,170 --> 00:03:04,400
+RYAN
+desejei uma boa viagem ao seu cavaleiro
+
+71
+00:03:04,400 --> 00:03:06,960
+RYAN
+e ainda avisei sobre as pedras.
+
+72
+00:03:06,960 --> 00:03:09,120
+RYAN
+Francamente, achei que tinha sido
+
+73
+00:03:09,120 --> 00:03:11,090
+RYAN
+bastante educado.
+
+74
+00:03:11,090 --> 00:03:13,080
+RYAN
+O problema, Majestade,
+
+75
+00:03:13,080 --> 00:03:15,370
+RYAN
+é que o senhor passou tanto tempo
+
+76
+00:03:15,370 --> 00:03:18,020
+RYAN
+cercado de pessoas que dizem sim…
+
+77
+00:03:18,020 --> 00:03:20,720
+RYAN
+que acabou confundindo uma recusa
+
+78
+00:03:20,720 --> 00:03:22,300
+RYAN
+com uma ofensa.
+
+79
+00:03:22,300 --> 00:03:24,130
+RYAN
+Eu não lhe devo ouro,
+
+80
+00:03:24,130 --> 00:03:26,130
+RYAN
+não lhe jurei lealdade
+
+81
+00:03:26,130 --> 00:03:27,740
+RYAN
+e, até onde me lembro,
+
+82
+00:03:27,740 --> 00:03:30,620
+RYAN
+não pedi sua permissão para viver aqui.
+
+83
+00:03:30,620 --> 00:03:32,590
+RYAN
+Então me diga…
+
+84
+00:03:32,590 --> 00:03:36,550
+RYAN
+O que exatamente o trouxe até a minha porta?
+
+85
+00:03:37,270 --> 00:03:38,530
+REI DE VALÉRIS
+Um duelo.
+
+86
+00:03:38,530 --> 00:03:40,170
+REI DE VALÉRIS
+Se vencer o meu campeão,
+
+87
+00:03:40,170 --> 00:03:42,790
+REI DE VALÉRIS
+dou meia-volta e levo meus homens comigo.
+
+88
+00:03:42,790 --> 00:03:45,290
+REI DE VALÉRIS
+Se perder, vai me servir.
+
+89
+00:03:45,290 --> 00:03:46,460
+REI DE VALÉRIS
+Aceita?
+
+90
+00:03:46,730 --> 00:03:48,210
+RYAN
+Um duelo?
+
+91
+00:03:48,210 --> 00:03:50,330
+RYAN
+Deixe-me entender.
+
+92
+00:03:50,330 --> 00:03:52,560
+RYAN
+O senhor trouxe um exército
+
+93
+00:03:52,560 --> 00:03:54,440
+RYAN
+até o alto de uma montanha
+
+94
+00:03:54,440 --> 00:03:57,900
+RYAN
+para descobrir se um único homem sabe lutar?
+
+95
+00:03:57,900 --> 00:03:59,800
+RYAN
+Poderia ter perguntado.
+
+96
+00:04:01,690 --> 00:04:03,520
+REI DE VALÉRIS
+Escolhi um homem que não preciso
+
+97
+00:04:03,520 --> 00:04:05,580
+REI DE VALÉRIS
+mandar golpear duas vezes.
+
+98
+00:04:05,960 --> 00:04:09,280
+RYAN
+Então esse é um dos seus melhores guerreiros?
+
+99
+00:04:09,280 --> 00:04:11,810
+RYAN
+Hum… boa postura.
+
+100
+00:04:11,810 --> 00:04:13,930
+RYAN
+Respiração controlada.
+
+101
+00:04:13,930 --> 00:04:16,530
+RYAN
+A mão direita está um pouco tensa,
+
+102
+00:04:16,530 --> 00:04:18,830
+RYAN
+mas… nada mal.
+
+103
+00:04:19,380 --> 00:04:20,900
+REI DE VALÉRIS
+Onde está sua espada?
+
+104
+00:04:21,970 --> 00:04:23,250
+RYAN
+Minha espada?
+
+105
+00:04:23,250 --> 00:04:24,600
+RYAN
+Está lá dentro.
+
+106
+00:04:25,150 --> 00:04:27,090
+REI DE VALÉRIS
+Vá buscá-la.
+
+107
+00:04:27,090 --> 00:04:28,330
+REI DE VALÉRIS
+Eu espero.
+
+108
+00:04:28,800 --> 00:04:31,590
+RYAN
+Não, não precisa esperar.
+
+109
+00:04:31,590 --> 00:04:33,420
+RYAN
+Já encontrei uma coisa.
+
+110
+00:04:34,470 --> 00:04:35,940
+REI DE VALÉRIS
+Um graveto?
+
+111
+00:04:37,500 --> 00:04:39,580
+RYAN
+O quê? É um graveto.
+
+112
+00:04:39,580 --> 00:04:41,800
+RYAN
+Não estou zombando de você.
+
+113
+00:04:41,800 --> 00:04:43,080
+RYAN
+Pelo contrário.
+
+114
+00:04:43,080 --> 00:04:45,870
+RYAN
+Ainda nem decidi se vou precisar dele.
+
+115
+00:04:45,870 --> 00:04:47,370
+RYAN
+Vamos fazer o seguinte…
+
+116
+00:04:47,370 --> 00:04:50,280
+RYAN
+Se conseguir me obrigar a buscar minha espada,
+
+117
+00:04:50,280 --> 00:04:52,180
+RYAN
+considero a vitória sua.
+
+118
+00:04:52,180 --> 00:04:54,490
+RYAN
+E se não conseguir… bom…
+
+119
+00:04:54,490 --> 00:04:57,820
+RYAN
+Espero que ninguém aqui tenha apostado muito dinheiro.
+
