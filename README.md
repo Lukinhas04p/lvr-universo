@@ -32,3 +32,6 @@ O [MP4 para assistir](elizeu/04_Teste/Elizeu_A_Maca_de_Pedra_Alta.mp4) foi recom
 
 ## Ryan Lincon • episódio 2
 [Roteiro e produção do episódio](ryan/EP02/README.md) · [Bíblia de personagens e referências](ryan/EP02/elenco/EP02_Biblia.md) · [Parte final](ryan/EP02/parte7/README.md). O primeiro arco de Ryan termina com o acordo para enfrentar a Facção da Cinza e o amanhecer em Valéris.
+
+## Elizeu • episódio 3 em produção
+[EP03 — A Fome de Vhaelor](producao/elizeu/EP03/README.md) — enredo aprovado em 28/12/2026. Continuar após Pedra Alta; território élfico e derrota diante de Vhaelor ainda enfraquecido.
