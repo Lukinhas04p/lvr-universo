@@ -1,6 +1,6 @@
 # Terras Eternas • EP03 — A Fome de Vhaelor
 
-**Proposta de roteiro, 28/12/2026 | LvR Studios.** A produção audiovisual ainda não começou. As cenas, o título, os diálogos e o tempo são propostas para o autor.
+**Enredo aprovado por Lucas Vinicius em 28/12/2026 | LvR Studios.** O autor aceitou as sugestões narrativas. Início da produção. Título de trabalho, tempos aproximados e diálogos sujeitos ao refinamento de cena.
 
 ## Premissas definidas por Lucas Vinicius
 
@@ -10,7 +10,7 @@
 - Os caminhos de Elizeu e Ryan convergirão, mas ainda não é necessário colocá-los frente a frente. Não antecipar o duelo nem o Submundo da segunda edição da HQ.
 - A regra de alimentação é uma decisão atual da adaptação. Não atribuir maldade a todos os orcs; a HQ contém orcs aliados. A relação exata entre Vhaelor e outras entidades permanece em aberto. O destino individual do irmão e as circunstâncias da morte da família ainda devem ser definidos pelo autor.
 
-## Proposta — cerca de 25 minutos
+## Estrutura aprovada — cerca de 25 minutos
 
 ### 1. A floresta silenciosa (0–2 min)
 Abertura noturna. Dois sentinelas élficos patrulham a floresta. Um encontra uma árvore marcada por garras, ouve o companheiro chamar pelo nome e percebe que não há ninguém atrás de si. Corte para o amanhecer. Um posto de fronteira está vazio. Mostrar indícios da criatura, sem revelar seu rosto ou a ligação familiar.
@@ -49,5 +49,8 @@ A patrulha encontra Elizeu gravemente ferido e o leva de volta. Ele diz a verdad
 
 **Gancho futuro:** notícias e relatos sobre ataques na fronteira podem chegar a Valéris. Não afirmar que a Facção da Cinza serve Vhaelor, nem fixar a simultaneidade com a HQ. A aproximação deve ocorrer quando o autor escolher. Na futura jornada de Ryan entre os orcs, respeitar a segunda edição da HQ.
 
-## Pendências de aprovação
-Nome da região e dos elfos, detalhes da família de Elizeu, o mecanismo exato ou a origem da pureza do sangue, ferimentos e tempo de recuperação, o modo da futura ligação com Ryan. Manter o título provisório. Não produzir arte ou vídeo até pedido de produção.
+## Detalhes em aberto
+Nome da região e dos elfos, detalhes da família de Elizeu, o mecanismo exato ou a origem da pureza do sangue, ferimentos e tempo de recuperação, o modo da futura ligação com Ryan. Manter o título como título de trabalho. Desenvolver as cenas em sequência.
+
+## Produção
+[Abertura — plano de cena](abertura/README.md) (em desenvolvimento).
