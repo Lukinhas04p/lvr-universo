@@ -8,6 +8,7 @@ Série original de boxe em uma metrópole de futuro próximo. Criador: Lucas Vin
 | --- | --- |
 | Cânone da história | [Universo](universo/README.md) |
 | Kai | [Ficha de personagem](personagens/kai/README.md) e [ficha de boxe](personagens/kai/arte/kai_boxe.webp) |
+| KAI-P02 | [Ficha e voz](personagens/kai-p02/README.md) · controle exclusivo de Lukinhas |
 | Personagens secundários | [Elenco](personagens/secundarios/README.md) |
 | Cenários | [Locais](locais/README.md) |
 | Moto | [Ficha da moto](referencias/moto/README.md) |

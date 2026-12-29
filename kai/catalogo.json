@@ -2,7 +2,7 @@
   "schema": 1,
   "obra": "KAI",
   "estudio": "LvR Studios",
-  "atualizado": "2026-12-28",
+  "atualizado": "2026-12-29",
   "estagio": "pilotos concluídos; série de 90s por iniciar",
   "continuidade": "CONTINUIDADE.md",
   "direcao": "producao/GUIA.md",
@@ -15,6 +15,13 @@
     "kai_mecanico": {
       "path": "personagens/kai/arte/kai_mecanico_estudo.webp",
       "status": "estudo pendente"
+    },
+    "kai_p02": {
+      "path": "personagens/kai-p02/visual.webp",
+      "ficha": "personagens/kai-p02/README.md",
+      "voz_teste": "personagens/kai-p02/voz.mp3",
+      "status": "estudo para avaliação exclusiva de Lucas Vinicius",
+      "original_library_id": "libfile_90c7ba0d2cc881918756d36c40c9de7f"
     }
   },
   "referencias": [
