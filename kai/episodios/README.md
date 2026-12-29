@@ -13,4 +13,4 @@ Os vídeos completos permanecem nos arquivos privados do autor, vinculados pelo 
 
 ## Série narrativa de 90 segundos
 
-Sem episódios renderizados ou roteiro aprovado nesta fase. Usar [continuidade](../CONTINUIDADE.md) como ponto de partida e [modelo](../producao/MODELO_EPISODIO.md) ao começar a escrita.
+[EP02 — Richard, O Intocável](EP02.md) · [Kai_EP02_O_Intocavel.mp4](https://chatgpt.com/library?file_id=libfile_1930bf86c9bc8191b8c268dbd41bb07c&account_id=personal)

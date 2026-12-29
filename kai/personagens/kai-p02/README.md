@@ -1,8 +1,8 @@
-# KAI-P02 | LvR Studios
+# Richard · KAI-P02 | LvR Studios
 
 **Controle criativo exclusivo de Lucas Vinicius.** Só Lucas Vinicius (Lukinhas) decide o nome, o passado, as falas, as ações, as relações, as habilidades e o destino de KAI-P02. A equipe pode apresentar sugestões quando solicitadas. Só incorporar decisões expressas de Lucas. Kai continua em criação conjunta.
 
-KAI-P02 é um código de arquivo provisório. Nome, idade, nacionalidade, papel na trama e relação com Kai ficam em aberto. O sotaque não determina a nacionalidade.
+Richard é o nome escolhido por Lucas para KAI-P02. Personagem do universo de Kai, sem vínculo estabelecido com Richard Diaz de Até o Último Round. Tem fama de intocável, esquiva por talento natural e pouco treina. Controle criativo exclusivo de Lucas.
 
 ## Desenho solicitado
 

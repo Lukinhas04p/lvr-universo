@@ -2,7 +2,7 @@
 
 ## Linha de produção oficial
 
-A história foi construída conceitualmente e já existem dois testes animados. O criador escolheu evoluir para episódios de aproximadamente 90 segundos, com cenas mais longas, diálogo e consequências narrativas. Não existe ainda episódio definitivo renderizado nesse padrão. O próximo trabalho é o primeiro roteiro de 90 s, antes de qualquer nova geração paga.
+[EP02 — Richard, O Intocável](episodios/EP02.md) entregue para avaliação. Richard é o nome escolhido por Lucas para KAI-P02. Personagem do universo de Kai, sem vínculo estabelecido com Richard Diaz de Até o Último Round. Tem fama de intocável, esquiva por talento natural e pouco treina. Controle criativo exclusivo de Lucas.
 
 ## O que já foi mostrado
 
@@ -25,6 +25,6 @@ Ambos foram chamados EP01 durante os testes. Nenhum deve ser renumerado retrospe
 
 ## Próximo episódio
 
-Planejamento a confirmar: escolher um acontecimento central e um conflito curto que evolua ao longo de 90 s. A sugestão anterior era a oficina, porém o roteiro definitivo não foi aprovado. Antes de gerar, confirmar elenco recorrente, estado inicial/final, diálogo, duração e orçamento. Nenhuma nova luta ou acontecimento foi inventado nesta atualização.
+Última cena do EP02 — Richard sai empinando a moto após o confronto na viela. Kai está a caminho da oficina desde a ligação do patrão. O próximo episódio aguarda decisões de Lucas.
 
 Para registrar novos episódios, copie [o modelo de ficha](producao/MODELO_EPISODIO.md) e acrescente a ordem no [índice](episodios/README.md), mantendo os testes e versões anteriores.

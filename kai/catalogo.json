@@ -3,7 +3,7 @@
   "obra": "KAI",
   "estudio": "LvR Studios",
   "atualizado": "2026-12-29",
-  "estagio": "pilotos concluídos; série de 90s por iniciar",
+  "estagio": "EP02 renderizado para avaliação",
   "continuidade": "CONTINUIDADE.md",
   "direcao": "producao/GUIA.md",
   "arte": {
@@ -108,6 +108,13 @@
       "id": "teste-b-final",
       "duration_s": 49.5,
       "library_id": "libfile_4e4058e6e6f88191aa00b2ffa85c1fd4"
+    },
+    {
+      "id": "ep02",
+      "title": "O Intocável",
+      "duration_s": 90,
+      "library_id": "libfile_1930bf86c9bc8191b8c268dbd41bb07c",
+      "status": "para avaliação"
     }
   ],
   "episodios_definitivos": []
