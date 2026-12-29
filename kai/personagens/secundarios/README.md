@@ -1,0 +1,12 @@
+# Elenco secundário — estudos
+
+Nenhum nome, ficha definitiva ou voz foi estabelecido.
+
+| Papel | Referência | Estado |
+| --- | --- | --- |
+| Mecânico barbudo | [quadro com Kai](mecanico_e_kai_ref.webp) | Aparece no teste da oficina, adulto, roupa escura de trabalho, reação bem-humorada. |
+| Segundo mecânico | [dois mecânicos](mecanicos_ref.webp) | Adulto, presente no conserto do carro. |
+| Organizador clandestino | Voz no telefone do teste | Sem aparência e voz oficial; no roteiro do teste oferece prêmio de 800 se vencer. |
+| Rival do teste da luta | [adversário](adversario_teste.webp) | Adulto, alto, musculoso, cabeça raspada, luvas e shorts azuis. Não está confirmado que seja o invicto citado na ligação. |
+
+As imagens são quadros reais das gerações anteriores e servem para reconstrução visual. Novos nomes, personalidades, fichas completas e vozes podem ser desenvolvidos antes de aparecerem no primeiro episódio narrativo.

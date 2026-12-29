@@ -1,5 +1,7 @@
 # LvR Studios • Universo compartilhado
 
+**[KAI — Biblioteca de produção](kai/README.md)** — série original de boxe em um universo separado de Terras Eternas. Consulte a continuidade e a ficha aprovada antes de roteirizar ou animar.
+
 **Antes de produzir ou revisar um vídeo de Terras Eternas**, ler a [direção de produção](producao/DIRECAO.md). Planejar a alternância entre ilustrações, atuação em motion comic, 2,5D, movimento 3D e animação quadro a quadro. Conferir as falas disponíveis e ouvir a mixagem exportada. A referência de ritmo para o YouTube é 50% de ilustração e atmosfera, 35% de atuação sutil e 15% de animação elaborada.
 
 **[Banco de vozes de Terras Eternas](vozes/README.md)** · [Catálogo](vozes/catalogo.json) · [Guia de dublagem](vozes/SKILL.md)

@@ -1,0 +1,107 @@
+{
+  "schema": 1,
+  "obra": "KAI",
+  "estudio": "LvR Studios",
+  "atualizado": "2026-12-28",
+  "estagio": "pilotos concluídos; série de 90s por iniciar",
+  "continuidade": "CONTINUIDADE.md",
+  "direcao": "producao/GUIA.md",
+  "arte": {
+    "kai_boxe": {
+      "path": "personagens/kai/arte/kai_boxe.webp",
+      "status": "aprovado",
+      "original_library_id": "libfile_5712943b6d8c819197c194a6f1738ca5"
+    },
+    "kai_mecanico": {
+      "path": "personagens/kai/arte/kai_mecanico_estudo.webp",
+      "status": "estudo pendente"
+    }
+  },
+  "referencias": [
+    {
+      "path": "personagens/secundarios/adversario_teste.webp",
+      "git_blob": "86ca384b07548c171b0b21dd8681664d746ce665",
+      "status": "quadro de teste"
+    },
+    {
+      "path": "personagens/secundarios/mecanico_e_kai_ref.webp",
+      "git_blob": "e431a25f035de1047e5f4f5713e78fb9b70975f2",
+      "status": "quadro de teste"
+    },
+    {
+      "path": "personagens/secundarios/mecanicos_ref.webp",
+      "git_blob": "b5e50527bb8ec1d26ba1e2511603849b9b6d411b",
+      "status": "quadro de teste"
+    },
+    {
+      "path": "personagens/kai/arte/kai_rosto_treino_ref.webp",
+      "git_blob": "4f21f039cc32724325b423952c9ad683bc159499",
+      "status": "quadro de teste"
+    },
+    {
+      "path": "personagens/kai/arte/kai_boxe.webp",
+      "git_blob": "57775429929ab970f619ed24119a4f73428894dc",
+      "status": "aprovado"
+    },
+    {
+      "path": "personagens/kai/arte/kai_mecanico_estudo.webp",
+      "git_blob": "7218be513239039785a81eca2efdfbcab2d5a442",
+      "status": "estudo"
+    },
+    {
+      "path": "referencias/moto/moto_tanque_ref.webp",
+      "git_blob": "ae2984cd6fb9a95f06d06fc7b4b3bf04f92dd8c9",
+      "status": "quadro de teste"
+    },
+    {
+      "path": "referencias/moto/moto_ref.webp",
+      "git_blob": "58d8f2700276b7224ca78592bab073f720516f04",
+      "status": "quadro de teste"
+    },
+    {
+      "path": "locais/apartamento_ref.webp",
+      "git_blob": "b115cc3047aad3a8dbf1903e3649ce65d4fe6d07",
+      "status": "quadro de teste"
+    },
+    {
+      "path": "locais/ringue_ref.webp",
+      "git_blob": "7729004d42521cb62d277c6dec4b7267b058e73c",
+      "status": "quadro de teste"
+    },
+    {
+      "path": "locais/oficina_ref.webp",
+      "git_blob": "b3e1fc728ab0f407a9b79018aad214d91a06bbe2",
+      "status": "quadro de teste"
+    },
+    {
+      "path": "locais/galpao_ref.webp",
+      "git_blob": "d6bb940940376afcded4d0a22e9bbed03c1a6428",
+      "status": "quadro de teste"
+    }
+  ],
+  "videos": [
+    {
+      "id": "teste-a",
+      "title": "O Preço de Vencer",
+      "duration_s": 45,
+      "library_id": "libfile_276a1fc2d2448191b8a3dca669d278a6"
+    },
+    {
+      "id": "teste-b",
+      "title": "O Garoto da Oficina",
+      "duration_s": 45,
+      "library_id": "libfile_85e9b07a8fcc81918d0f7b547c289a23"
+    },
+    {
+      "id": "teste-b-vertical",
+      "duration_s": 45,
+      "library_id": "libfile_fad4570436848191abd6dc1a7fd86ff7"
+    },
+    {
+      "id": "teste-b-final",
+      "duration_s": 49.5,
+      "library_id": "libfile_4e4058e6e6f88191aa00b2ffa85c1fd4"
+    }
+  ],
+  "episodios_definitivos": []
+}
