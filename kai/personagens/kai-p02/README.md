@@ -14,7 +14,18 @@ KAI-P02 é um código de arquivo provisório. Nome, idade, nacionalidade, papel 
 
 [Arte original em PNG](https://chatgpt.com/library?file_id=libfile_90c7ba0d2cc881918756d36c40c9de7f&account_id=personal) · [Versão leve](visual.webp)
 
-## Teste de voz
+## Personalidade definida por Lucas em 29/12/2026
+
+- Inteligente como Kai, aprende qualquer habilidade com rapidez. Frio no trato, seguro de si e facilmente irritável. Tem pouco autocontrole, age por impulso e às vezes é ingênuo apesar da inteligência.
+- Tem pouco dinheiro e uma ambição enorme. Quer ter dinheiro e poder, gosta de ostentar, aproveitar a vida e se entregar ao luxo e aos prazeres. É mulherengo.
+- Tem dependência de uísque e do hábito de fumar, incluindo cigarro e maconha. Na animação, sugerir com objetos e atmosfera. Manter fora de cena as atividades que lhe dão dinheiro. Não inventar quais são.
+- Vai direto ao ponto, fala o que pensa na hora e raramente faz trocadilhos. Interpretar com voz grave, segura e fria, sotaque mexicano bem marcado em português, espanhol espontâneo e sem caricatura. Esta direção prevalece sobre o humor proposto no primeiro teste.
+
+## Apresentação em avaliação
+
+[KAI-P02_Apresentacao.mp4](https://chatgpt.com/library?file_id=libfile_caae5bd6bbd881918f2cc2aa11ca4e01&account_id=personal) · 19,6 s · Anime Studio e Kling 4.5 · vertical. Abertura na favela com dinheiro, copo e fumaça. Empinada e corte para o ajuste das luvas. A fala sobre querer tudo é uma proposta para o vídeo. A voz gerada tem sotaque mais leve em português que o solicitado. Aguardar avaliação de Lucas antes de torná-la referência oficial. Sem nome definido.
+
+## Teste de voz anterior
 
 Português brasileiro com sotaque mexicano, voz encorpada e grave, sorriso discreto, alternância natural entre brincadeira e seriedade. Expressões em espanhol com moderação. Voz fictícia original. Usar a amostra para conferir o resultado de cada geração. O primeiro teste agudo foi descartado. A voz oficial depende da escolha de Lucas.
 
