@@ -27,6 +27,8 @@ Ambos foram chamados EP01 durante os testes. Nenhum deve ser renumerado retrospe
 
 ## Próximo episódio
 
-No fim do EP03, Don Ramiro oferece a Richard uma comissão sobre as apostas numa grande luta do morro. Empurra um envelope pela mesa e oferece mercadorias para ele vender até lá. A câmera fecha no olhar de Richard. A resposta cabe a Lucas. O adversário e o conteúdo do envelope continuam em aberto. Kai está a caminho da oficina desde a ligação do patrão. O próximo episódio aguarda decisões de Lucas.
+No fim do EP03, Don Ramiro oferece a Richard uma comissão sobre as apostas numa grande luta do morro. Empurra um envelope pela mesa e oferece mercadorias para ele vender até lá. A câmera fecha no olhar de Richard. A resposta cabe a Lucas. O adversário e o conteúdo do envelope continuam em aberto. 
+
+No EP04, Kai reconhece Richard pela perseguição na TV. Conserta a moto grafite e recebe o pagamento. Richard o chama de mecânico mesmo depois de ouvir seu nome. À noite, Kai treina no galpão ao lado da própria moto inacabada. Um rapaz liga sobre o campeonato do morro. Kai pergunta “Quanto paga?”. Aceite, chaveamento e adversário seguem em aberto.
 
 Para registrar novos episódios, copie [o modelo de ficha](producao/MODELO_EPISODIO.md) e acrescente a ordem no [índice](episodios/README.md), mantendo os testes e versões anteriores.

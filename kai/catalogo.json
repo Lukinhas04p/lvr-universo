@@ -3,7 +3,7 @@
   "obra": "KAI",
   "estudio": "LvR Studios",
   "atualizado": "2026-12-29",
-  "estagio": "EP03 renderizado para avaliação",
+  "estagio": "EP04 para avaliação",
   "continuidade": "CONTINUIDADE.md",
   "direcao": "producao/GUIA.md",
   "arte": {
@@ -126,6 +126,13 @@
       "title": "O Preço do Talento",
       "duration_s": 90,
       "library_id": "libfile_9c5c746b84bc8191b1f0b0bba40b4409",
+      "status": "para avaliação"
+    },
+    {
+      "id": "ep04",
+      "title": "Caminhos Cruzados",
+      "duration_s": 90,
+      "library_id": "libfile_c0b96e9102a48191b594af31b122fc24",
       "status": "para avaliação"
     }
   ],

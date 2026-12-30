@@ -16,3 +16,5 @@ Os vídeos completos permanecem nos arquivos privados do autor, vinculados pelo 
 [EP02 — Richard, O Intocável](EP02.md) · [Kai_EP02_O_Intocavel.mp4](https://chatgpt.com/library?file_id=libfile_1930bf86c9bc8191b8c268dbd41bb07c&account_id=personal)
 
 [EP03 — Richard, O Preço do Talento](EP03.md) · [Kai_EP03_O_Preco_do_Talento.mp4](https://chatgpt.com/library?file_id=libfile_9c5c746b84bc8191b1f0b0bba40b4409&account_id=personal)
+
+[EP04 — Caminhos Cruzados](EP04.md) · [Kai_EP04_Caminhos_Cruzados.mp4](https://chatgpt.com/library?file_id=libfile_c0b96e9102a48191b594af31b122fc24&account_id=personal)
