@@ -22,6 +22,11 @@
       "voz_teste": "personagens/kai-p02/voz.mp3",
       "status": "estudo para avaliação exclusiva de Lucas Vinicius",
       "original_library_id": "libfile_90c7ba0d2cc881918756d36c40c9de7f"
+    },
+    "moto_richard": {
+      "path": "referencias/moto-richard/moto_richard.webp",
+      "ficha": "referencias/moto-richard/README.md",
+      "status": "referência visual do EP02"
     }
   },
   "referencias": [

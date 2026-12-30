@@ -38,3 +38,8 @@ Frase de audição sem valor narrativo. Perfil privado Sound `voice_6b341ecd0420
 ## Referências privadas de Lucas
 
 [IMG_4515.jpeg](https://chatgpt.com/library?file_id=libfile_af31f85a106c81919c56dc6fda5a8720&account_id=personal) · [IMG_4516.jpeg](https://chatgpt.com/library?file_id=libfile_8efecced59b4819193b085730d80d958&account_id=personal) · [IMG_4517.jpeg](https://chatgpt.com/library?file_id=libfile_fe6d84b03bb08191a6cd80b7b7482994&account_id=personal)
+
+
+## Continuidade do EP02
+
+Usar o rosto, o degradê baixo, o bigode fino e as proporções de O Intocável como referência prioritária para novos planos. [Moto de Richard e quadros do episódio](../../referencias/moto-richard/README.md).

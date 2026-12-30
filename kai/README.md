@@ -11,7 +11,8 @@ Série original de boxe em uma metrópole de futuro próximo. Criador: Lucas Vin
 | KAI-P02 | [Ficha e voz](personagens/kai-p02/README.md) · controle exclusivo de Lukinhas |
 | Personagens secundários | [Elenco](personagens/secundarios/README.md) |
 | Cenários | [Locais](locais/README.md) |
-| Moto | [Ficha da moto](referencias/moto/README.md) |
+| Moto de Kai | [Projeto no galpão](referencias/moto/README.md) |
+| Moto de Richard | [Arte e quadros do EP02](referencias/moto-richard/README.md) |
 | Testes já concluídos e versões | [Episódios e registros](episodios/README.md) |
 | Próximo roteiro | [Estado da produção](CONTINUIDADE.md) |
 | Pipeline de roteiro, áudio e publicação | [Guia de produção](producao/GUIA.md) |
