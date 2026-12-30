@@ -3,7 +3,7 @@
   "obra": "KAI",
   "estudio": "LvR Studios",
   "atualizado": "2026-12-29",
-  "estagio": "EP02 renderizado para avaliação",
+  "estagio": "EP03 renderizado para avaliação",
   "continuidade": "CONTINUIDADE.md",
   "direcao": "producao/GUIA.md",
   "arte": {
@@ -114,6 +114,13 @@
       "title": "O Intocável",
       "duration_s": 90,
       "library_id": "libfile_1930bf86c9bc8191b8c268dbd41bb07c",
+      "status": "para avaliação"
+    },
+    {
+      "id": "ep03",
+      "title": "O Preço do Talento",
+      "duration_s": 90,
+      "library_id": "libfile_9c5c746b84bc8191b1f0b0bba40b4409",
       "status": "para avaliação"
     }
   ],

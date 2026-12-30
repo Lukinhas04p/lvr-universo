@@ -2,6 +2,8 @@
 
 ## Linha de produção oficial
 
+[EP03 — O Preço do Talento](episodios/EP03.md) entregue para avaliação.
+
 [EP02 — Richard, O Intocável](episodios/EP02.md) entregue para avaliação. Richard é o nome escolhido por Lucas para KAI-P02. Personagem do universo de Kai, sem vínculo estabelecido com Richard Diaz de Até o Último Round. Tem fama de intocável, esquiva por talento natural e pouco treina. Controle criativo exclusivo de Lucas.
 
 ## O que já foi mostrado
@@ -25,6 +27,6 @@ Ambos foram chamados EP01 durante os testes. Nenhum deve ser renumerado retrospe
 
 ## Próximo episódio
 
-Última cena do EP02 — Richard sai empinando a moto após o confronto na viela. Kai está a caminho da oficina desde a ligação do patrão. O próximo episódio aguarda decisões de Lucas.
+No fim do EP03, Don Ramiro oferece a Richard uma comissão sobre as apostas numa grande luta do morro. Empurra um envelope pela mesa e oferece mercadorias para ele vender até lá. A câmera fecha no olhar de Richard. A resposta cabe a Lucas. O adversário e o conteúdo do envelope continuam em aberto. Kai está a caminho da oficina desde a ligação do patrão. O próximo episódio aguarda decisões de Lucas.
 
 Para registrar novos episódios, copie [o modelo de ficha](producao/MODELO_EPISODIO.md) e acrescente a ordem no [índice](episodios/README.md), mantendo os testes e versões anteriores.

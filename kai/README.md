@@ -17,11 +17,11 @@ Série original de boxe em uma metrópole de futuro próximo. Criador: Lucas Vin
 | Pipeline de roteiro, áudio e publicação | [Guia de produção](producao/GUIA.md) |
 | Inventário para ferramentas | [catalogo.json](catalogo.json) |
 
-## Estado em 28/12/2026
+## Estado em 29/12/2026
 
 - Identidade visual de Kai no ringue aprovada pelo criador; ficha mecânico é estudo novo.
 - Dois vídeos de 45 s foram renderizados com Kling 4.5. O segundo recebeu versão Shorts vertical, música e vinhetas.
 - Autor e equipe avaliaram a montagem como próxima de um trailer. Preservamos as versões; novo padrão pretendido: episódios narrativos de 90 s encadeados.
-- Primeiro roteiro nesse padrão ainda não foi escrito nem produzido. Nenhuma cena adicional foi gerada para criar esta biblioteca.
+- [EP03 — O Preço do Talento](episodios/EP03.md) com [elenco extraído da animação](personagens/secundarios/EP03.md).
 
 Slogan LvR Studios: **Criamos mundos. Contamos lendas.**

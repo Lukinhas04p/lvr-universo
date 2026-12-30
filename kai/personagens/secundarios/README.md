@@ -1,6 +1,6 @@
 # Elenco secundário — estudos
 
-Nenhum nome, ficha definitiva ou voz foi estabelecido.
+[Elenco do EP03](EP03.md) · imagens e vozes do corte em avaliação.
 
 | Papel | Referência | Estado |
 | --- | --- | --- |
