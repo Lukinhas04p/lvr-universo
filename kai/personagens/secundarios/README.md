@@ -10,3 +10,6 @@
 | Rival do teste da luta | [adversário](adversario_teste.webp) | Adulto, alto, musculoso, cabeça raspada, luvas e shorts azuis. Não está confirmado que seja o invicto citado na ligação. |
 
 As imagens são quadros reais das gerações anteriores e servem para reconstrução visual. Novos nomes, personalidades, fichas completas e vozes podem ser desenvolvidos antes de aparecerem no primeiro episódio narrativo.
+
+
+[Elenco EP05](EP05.md)

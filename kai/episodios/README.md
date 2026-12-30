@@ -18,3 +18,5 @@ Os vídeos completos permanecem nos arquivos privados do autor, vinculados pelo 
 [EP03 — Richard, O Preço do Talento](EP03.md) · [Kai_EP03_O_Preco_do_Talento.mp4](https://chatgpt.com/library?file_id=libfile_9c5c746b84bc8191b1f0b0bba40b4409&account_id=personal)
 
 [EP04 — Caminhos Cruzados](EP04.md) · [Kai_EP04_Caminhos_Cruzados.mp4](https://chatgpt.com/library?file_id=libfile_c0b96e9102a48191b594af31b122fc24&account_id=personal)
+
+[EP05 — Cada Golpe Tem um Preço](EP05.md) · [Kai_EP05_Cada_Golpe_Tem_um_Preco.mp4](https://chatgpt.com/library?file_id=libfile_4b6a0265cccc8191a1cbc2c540acfec9&account_id=personal)

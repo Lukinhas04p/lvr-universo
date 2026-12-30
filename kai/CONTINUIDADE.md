@@ -31,4 +31,6 @@ No fim do EP03, Don Ramiro oferece a Richard uma comissão sobre as apostas numa
 
 No EP04, Kai reconhece Richard pela perseguição na TV. Conserta a moto grafite e recebe o pagamento. Richard o chama de mecânico mesmo depois de ouvir seu nome. À noite, Kai treina no galpão ao lado da própria moto inacabada. Um rapaz liga sobre o campeonato do morro. Kai pergunta “Quanto paga?”. Aceite, chaveamento e adversário seguem em aberto.
 
+No EP05, Kai antecipa o direto do adversário de azul e vence. Ajuda a avó com a luz, a comida e o remédio. Guarda os últimos cem reais na bota junto com outras economias. O destino da poupança segue em aberto. Na oficina, o rapaz da ligação oferece ao campeão R$ 15 mil, um kit de boxe novo e a oportunidade de treinar em uma academia da cidade grande. Kai pergunta “Onde eu assino?”. Inscrição, chaves, adversários e apresentação da cidade seguem em aberto.
+
 Para registrar novos episódios, copie [o modelo de ficha](producao/MODELO_EPISODIO.md) e acrescente a ordem no [índice](episodios/README.md), mantendo os testes e versões anteriores.

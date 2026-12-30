@@ -25,5 +25,6 @@ Série original de boxe em uma metrópole de futuro próximo. Criador: Lucas Vin
 - Autor e equipe avaliaram a montagem como próxima de um trailer. Preservamos as versões; novo padrão pretendido: episódios narrativos de 90 s encadeados.
 - [EP03 — O Preço do Talento](episodios/EP03.md) com [elenco extraído da animação](personagens/secundarios/EP03.md).
 - [EP04 — Caminhos Cruzados](episodios/EP04.md)
+- [EP05 — Cada Golpe Tem um Preço](episodios/EP05.md)
 
 Slogan LvR Studios: **Criamos mundos. Contamos lendas.**
