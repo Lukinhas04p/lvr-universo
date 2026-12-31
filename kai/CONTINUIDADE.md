@@ -38,3 +38,7 @@ Para registrar novos episódios, copie [o modelo de ficha](producao/MODELO_EPISO
 ## Santiago — decisão do autor em 31/12/2026
 
 Santiago, 27 anos, irmão de Richard e integrante de uma gangue, foi quem forjou e ensinou tudo a Richard. Richard se distanciou após sua prisão por assassinato. Santiago está preso e sairá mais adiante; não antecipar a soltura. Na presença do irmão, Richard é outra pessoa. Consultar [ficha oficial](personagens/santiago/README.md). As circunstâncias do assassinato, duração da pena e ocasião da volta não estão definidas.
+
+## Cidade — 31/12/2026
+
+O mundo de KAI possui uma grande metrópole brasileira fictícia chamada Santa Aurora, com praias, shoppings, comunidades, bairros residenciais e de luxo, esportes e cultura. Jogadores, lutadores, músicos e outros famosos fictícios existem na cidade. [Ficha da cidade](locais/santa-aurora/README.md). Não fixar a localização precisa de cenários já exibidos sem consultar os episódios.
