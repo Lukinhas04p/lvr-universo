@@ -17,3 +17,5 @@ As imagens são quadros reais das gerações anteriores e servem para reconstru�
 [EP07 • Breno, amigo de Kai — ficha e quadros de referência](../breno/README.md)
 
 [Don Ramiro — ficha e modelo visual oficial](../ramiro/README.md)
+
+[Referências de figurantes adultas — repertório visual variável](figurantes-adultas/README.md)

@@ -54,3 +54,11 @@ Usar o rosto, o degradê baixo, o bigode fino e as proporções de O Intocável 
 4. Polo branca, jeans azul-claro bem rasgado e tênis brancos.
 
 Todos os figurinos e acessórios devem ser desenhados sem marcas, nomes ou logotipos comerciais. Preservar rosto, cabelo, bigode, proporções e tatuagem no braço esquerdo; braço direito limpo. As roupas originais continuam válidas.
+
+### Quinto visual — treino e rua
+
+**Aprovado em 31/12/2026.** Sem camisa, calça de treino preta de pernas bem largas, tênis branco com amortecimento de colunas por toda a sola (estética 12 molas), óculos esportivos de armação prateada e lentes vermelhas (estilo Juju). Sem marcas comerciais. Tatuagem dos três querubins no peito e manga no braço esquerdo, braço direito limpo.
+
+![Visual de treino e rua](treino_juju.webp)
+
+[Prancha original](https://chatgpt.com/library?file_id=libfile_dcd60feae2d48191b7e388386b401f0a&account_id=personal)
