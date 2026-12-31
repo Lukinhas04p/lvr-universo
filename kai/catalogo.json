@@ -42,6 +42,36 @@
       "ficha": "locais/santa-aurora/README.md",
       "git_blob": "22861521292e58a5f789f894a4b1536e97f8a383",
       "status": "conceito para avaliação"
+    },
+    "morro_morro": {
+      "path": "locais/santa-aurora/morro-do-horizonte/morro.webp",
+      "ficha": "locais/santa-aurora/morro-do-horizonte/README.md",
+      "status": "referência para aprovação visual",
+      "git_blob": "9cbd79666d4891cc8ac440bc5fa913532b7410bb"
+    },
+    "morro_oficina": {
+      "path": "locais/santa-aurora/morro-do-horizonte/oficina.webp",
+      "ficha": "locais/santa-aurora/morro-do-horizonte/README.md",
+      "status": "referência para aprovação visual",
+      "git_blob": "9b07ff9023cbb5adca153f8c3c89bfb2c6c846f6"
+    },
+    "morro_casa_kai": {
+      "path": "locais/santa-aurora/morro-do-horizonte/casa_kai.webp",
+      "ficha": "locais/santa-aurora/morro-do-horizonte/README.md",
+      "status": "referência para aprovação visual",
+      "git_blob": "7a7bf4cb0c7501e1c823b2854ea1a50788659950"
+    },
+    "morro_casa_richard": {
+      "path": "locais/santa-aurora/morro-do-horizonte/casa_richard.webp",
+      "ficha": "locais/santa-aurora/morro-do-horizonte/README.md",
+      "status": "referência para aprovação visual",
+      "git_blob": "32ab29dd1a5692fc1cbe05aa16b4344803a30ba0"
+    },
+    "morro_bar": {
+      "path": "locais/santa-aurora/morro-do-horizonte/bar.webp",
+      "ficha": "locais/santa-aurora/morro-do-horizonte/README.md",
+      "status": "referência para aprovação visual",
+      "git_blob": "d2c270ecf583372892258e717f26a4f2cc924100"
     }
   },
   "referencias": [
