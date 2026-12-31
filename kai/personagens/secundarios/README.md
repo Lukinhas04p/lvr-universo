@@ -21,3 +21,5 @@ As imagens são quadros reais das gerações anteriores e servem para reconstru�
 [Referências de figurantes adultas — repertório visual variável](figurantes-adultas/README.md)
 
 [Júlia — ficha visual e narrativa oficial](../julia/README.md)
+
+[Santiago — irmão e mentor de Richard, ficha visual e narrativa](../santiago/README.md)
