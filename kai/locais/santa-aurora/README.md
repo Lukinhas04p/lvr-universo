@@ -31,3 +31,7 @@ População, área, mapa detalhado, estado, ano exato, nomes de instituições e
 ![Santa Aurora ao entardecer](panorama.webp)
 
 Prancha de referência ambiental, aguardando avaliação artística. A arte demonstra as regiões em conjunto; não é mapa métrico nem fixa a identidade dos figurantes ou a posição de residências já exibidas.
+
+## Morro do Horizonte — desenvolvimento
+
+[Comunidade de Kai e Richard, oficina, casas e bar](morro-do-horizonte/README.md). É a região em que ambos moram, com comércio local e vida de bairro. A planta geral e ruas exatas seguem em aberto.
