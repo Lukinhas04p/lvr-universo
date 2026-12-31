@@ -43,3 +43,14 @@ Frase de audição sem valor narrativo. Perfil privado Sound `voice_6b341ecd0420
 ## Continuidade do EP02
 
 Usar o rosto, o degradê baixo, o bigode fino e as proporções de O Intocável como referência prioritária para novos planos. [Moto de Richard e quadros do episódio](../../referencias/moto-richard/README.md).
+
+## Figurinos Streetwear — aprovados em 31/12/2026
+
+![Quatro visuais casuais](streetwear.webp)
+
+1. Polo branca, boné branco, bermuda cinza abaixo dos joelhos, slides claros e relógio prateado de mostrador azul.
+2. Camiseta branca, jeans grafite rasgado com respingos claros e tênis brancos.
+3. Polo preta, bermuda clara de cordão, chinelos brancos e relógio digital preto.
+4. Polo branca, jeans azul-claro bem rasgado e tênis brancos.
+
+Todos os figurinos e acessórios devem ser desenhados sem marcas, nomes ou logotipos comerciais. Preservar rosto, cabelo, bigode, proporções e tatuagem no braço esquerdo; braço direito limpo. As roupas originais continuam válidas.
