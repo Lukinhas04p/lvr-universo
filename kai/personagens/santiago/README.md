@@ -3,10 +3,11 @@
 **Cânone narrativo e direção visual definidos por Lucas Vinicius em 31/12/2026.**
 
 ## Identidade e personalidade
+- Idade canônica: **27 anos**.
 - Irmão de Richard (KAI-P02), integrante de uma gangue e envolvido com o crime.
 - Marrento, maldoso, raivoso, desenrolado; presença intimidadora e atitude de quem não se deixa intimidar.
 - Foi a figura que forjou Richard e lhe ensinou tudo. Na presença do irmão, Richard é outra pessoa (mudança de comportamento confirmada pelo autor, a natureza exata fica em aberto).
-- Richard se distanciou de Santiago quando este foi preso. No momento atual da história, Santiago está preso. Sairá da prisão mais adiante; não antecipar sua volta, o motivo da prisão, a pena ou o episódio da soltura.
+- Richard se distanciou de Santiago quando este foi preso por assassinato. No momento atual da história, Santiago está preso. Sairá da prisão mais adiante; não antecipar sua volta, a pena ou o episódio da soltura.
 
 ## Aparência oficial solicitada
 - Adulto jovem, físico atlético, seco, definido e natural de lutador; sem volume exagerado. Pele clara, levemente bronzeada.
@@ -19,7 +20,7 @@
 A próxima aparição deve respeitar o estado prisional. Flashbacks são possíveis somente mediante roteiro aprovado. Não atribuir a Richard novas falas, ações ou escolhas sem aprovação do criador.
 
 ## Em aberto
-Idade exata (a arte tem aparência de 25–28 anos, não é idade canônica), altura, sobrenome, voz, nome da gangue, circunstâncias da prisão e da soltura. Não definir por conta própria.
+Altura, sobrenome, voz, nome da gangue, identidade da vítima, circunstâncias do assassinato, duração da pena e circunstâncias da soltura. Não definir por conta própria.
 
 ## Estudos visuais anteriores (não usar cabelo ou barba desses estudos)
 - [Primeira versão, barba cheia e moicano escuro](https://chatgpt.com/library?file_id=libfile_d1130f3b147481918d5791a8b85244fb&account_id=personal)
@@ -35,4 +36,6 @@ Idade exata (a arte tem aparência de 25–28 anos, não é idade canônica), al
 3. Regata branca, calça larga de treino preta, tênis branco e corrente prateada.
 4. Moletom vinho escuro com capuz abaixado, jeans cinza largo e tênis preto.
 
-A prancha substitui visualmente cabelo e barba dos estudos anteriores. A faixa etária impressa é apenas referência de aparência. Manter as tatuagens e cicatrizes; roupas sem marcas. A aprovação final do desenho e dos figurinos pode ser refinada pelo autor.
+A prancha substitui visualmente cabelo e barba dos estudos anteriores. A faixa etária impressa é uma referência de aparência; a idade canônica é 27 anos. Manter as tatuagens e cicatrizes; roupas sem marcas. Desenho e figurinos aprovados pelo autor.
+
+[Prancha original aprovada](https://chatgpt.com/library?file_id=libfile_4aa554ab46188191b3ee5d558bf83805&account_id=personal)
