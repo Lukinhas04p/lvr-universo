@@ -34,3 +34,7 @@ No EP04, Kai reconhece Richard pela perseguição na TV. Conserta a moto grafite
 No EP05, Kai antecipa o direto do adversário de azul e vence. Ajuda a avó com a luz, a comida e o remédio. Guarda os últimos cem reais na bota junto com outras economias. O destino da poupança segue em aberto. Na oficina, o rapaz da ligação oferece ao campeão R$ 15 mil, um kit de boxe novo e a oportunidade de treinar em uma academia da cidade grande. Kai pergunta “Onde eu assino?”. Inscrição, chaves, adversários e apresentação da cidade seguem em aberto.
 
 Para registrar novos episódios, copie [o modelo de ficha](producao/MODELO_EPISODIO.md) e acrescente a ordem no [índice](episodios/README.md), mantendo os testes e versões anteriores.
+
+## Santiago — decisão do autor em 31/12/2026
+
+Santiago, irmão de Richard e integrante de uma gangue, foi quem forjou e ensinou tudo a Richard. Richard se distanciou após sua prisão. Santiago está preso e sairá mais adiante; não antecipar a soltura. Na presença do irmão, Richard é outra pessoa. Consultar [ficha oficial](personagens/santiago/README.md). Motivo, duração da pena e ocasião da volta não estão definidos.
