@@ -42,3 +42,7 @@ Santiago, 27 anos, irmão de Richard e integrante de uma gangue, foi quem forjou
 ## Cidade — 31/12/2026
 
 O mundo de KAI possui uma grande metrópole brasileira fictícia chamada Santa Aurora, com praias, shoppings, comunidades, bairros residenciais e de luxo, esportes e cultura. Jogadores, lutadores, músicos e outros famosos fictícios existem na cidade. [Ficha da cidade](locais/santa-aurora/README.md). Não fixar a localização precisa de cenários já exibidos sem consultar os episódios.
+
+## Locais de Morro do Horizonte — 31/12/2026
+
+Kai e Richard vivem na comunidade Morro do Horizonte. A [ficha dos cenários recorrentes](locais/santa-aurora/morro-do-horizonte/README.md) reúne oficina onde Kai trabalha (EP04), sua casa, kitnet de Richard (EP06) e bar da sinuca (EP07). Não confundir oficina e galpão de treino. Distâncias e mapa definitivo em aberto.
