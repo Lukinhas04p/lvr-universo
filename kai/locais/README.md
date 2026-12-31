@@ -12,3 +12,7 @@ O sonho de um estádio profissional do teste não é o local real da luta. Mante
 ## Cidade de KAI
 
 [Santa Aurora — metrópole, distritos e direção visual](santa-aurora/README.md). As localizações dos cenários recorrentes permanecem abertas até associá-los às referências dos episódios.
+
+## Morro do Horizonte
+
+[Comunidade de Kai e Richard — oficina, casas e bar](santa-aurora/morro-do-horizonte/README.md). As fichas de cenário ampliam as referências de episódio, preservando as imagens antigas.
