@@ -8,3 +8,7 @@ As imagens abaixo são quadros dos testes animados. Preservam a direção visual
 - [Ringue clandestino](ringue_ref.webp) — referência de teste de combate. O circuito clandestino ainda não tem localização, padrão ou nome definitivo.
 
 O sonho de um estádio profissional do teste não é o local real da luta. Manter os ambientes claramente distintos.
+
+## Cidade de KAI
+
+[Santa Aurora — metrópole, distritos e direção visual](santa-aurora/README.md). As localizações dos cenários recorrentes permanecem abertas até associá-los às referências dos episódios.
