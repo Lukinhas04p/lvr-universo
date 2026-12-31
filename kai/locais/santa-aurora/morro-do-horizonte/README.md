@@ -12,3 +12,27 @@ Direção do autor, 31/12/2026: os dois vivem na favela de Santa Aurora. Usar Mo
 Os dois moram na mesma comunidade, mas não necessariamente na mesma rua. Oficina e bar vinculados ao bairro e acessíveis a partir da comunidade, sem impor distâncias ou posições exatas antes do mapa detalhado. Casas e oficina devem ser reconhecíveis em cada vídeo. Fixar as posições de elementos relevantes após decisão de planta; conservar tomadas já publicadas e vestir locais com variações cotidianas, sem logos comerciais. A nova arte é referência de ambientes, não estabelece ações novas de Richard ou outros personagens.
 
 A casa da avó, galpão de treino, galpão do campeonato e território de gangues ainda aguardam fichas próprias. Não criar novas gangues nesta etapa.
+
+## Pranchas de referência — 31/12/2026
+
+### Vista geral da comunidade
+
+![Vista geral da comunidade](morro.webp)
+
+### Oficina — interior, fachada e contracampo
+
+![Oficina — interior, fachada e contracampo](oficina.webp)
+
+### Casa de Kai — interior e fachada
+
+![Casa de Kai — interior e fachada](casa_kai.webp)
+
+### Casa de Richard — interior, fachada e contracampo
+
+![Casa de Richard — interior, fachada e contracampo](casa_richard.webp)
+
+### Bar — salão, fachada e contracampo
+
+![Bar — salão, fachada e contracampo](bar.webp)
+
+As artes são propostas de cenário para revisão visual do autor. Os quadros novos ampliam os enquadramentos já vistos; a cozinha compacta e a fachada de Kai, os detalhes de fachada do bar e da oficina e a disposição exata do mobiliário são propostas de produção. Não usar logotipos de bebidas ou marcas de veículos como elementos oficiais. A planta final requer confirmar as relações espaciais entre os ângulos.
