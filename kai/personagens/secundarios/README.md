@@ -19,3 +19,5 @@ As imagens são quadros reais das gerações anteriores e servem para reconstru�
 [Don Ramiro — ficha e modelo visual oficial](../ramiro/README.md)
 
 [Referências de figurantes adultas — repertório visual variável](figurantes-adultas/README.md)
+
+[Júlia — ficha visual e narrativa oficial](../julia/README.md)
