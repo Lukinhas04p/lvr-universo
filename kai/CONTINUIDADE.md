@@ -37,4 +37,4 @@ Para registrar novos episódios, copie [o modelo de ficha](producao/MODELO_EPISO
 
 ## Santiago — decisão do autor em 31/12/2026
 
-Santiago, irmão de Richard e integrante de uma gangue, foi quem forjou e ensinou tudo a Richard. Richard se distanciou após sua prisão. Santiago está preso e sairá mais adiante; não antecipar a soltura. Na presença do irmão, Richard é outra pessoa. Consultar [ficha oficial](personagens/santiago/README.md). Motivo, duração da pena e ocasião da volta não estão definidos.
+Santiago, 27 anos, irmão de Richard e integrante de uma gangue, foi quem forjou e ensinou tudo a Richard. Richard se distanciou após sua prisão por assassinato. Santiago está preso e sairá mais adiante; não antecipar a soltura. Na presença do irmão, Richard é outra pessoa. Consultar [ficha oficial](personagens/santiago/README.md). As circunstâncias do assassinato, duração da pena e ocasião da volta não estão definidas.
