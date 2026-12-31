@@ -31,8 +31,11 @@
     "santiago": {
       "path": "personagens/santiago/visual.webp",
       "ficha": "personagens/santiago/README.md",
-      "status": "cânone e direção aprovados; prancha e figurinos para revisão final",
-      "git_blob": "34ae2f18b9f543ae471d1a302aa43d5fbdf04859"
+      "status": "aprovado",
+      "git_blob": "34ae2f18b9f543ae471d1a302aa43d5fbdf04859",
+      "idade": 27,
+      "motivo_prisao": "assassinato",
+      "original_library_id": "libfile_4aa554ab46188191b3ee5d558bf83805"
     }
   },
   "referencias": [
