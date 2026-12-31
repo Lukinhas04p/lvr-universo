@@ -36,6 +36,12 @@
       "idade": 27,
       "motivo_prisao": "assassinato",
       "original_library_id": "libfile_4aa554ab46188191b3ee5d558bf83805"
+    },
+    "santa_aurora": {
+      "path": "locais/santa-aurora/panorama.webp",
+      "ficha": "locais/santa-aurora/README.md",
+      "git_blob": "22861521292e58a5f789f894a4b1536e97f8a383",
+      "status": "conceito para avaliação"
     }
   },
   "referencias": [
