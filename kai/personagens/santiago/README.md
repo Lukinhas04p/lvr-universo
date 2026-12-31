@@ -25,3 +25,14 @@ Idade exata (a arte tem aparência de 25–28 anos, não é idade canônica), al
 - [Primeira versão, barba cheia e moicano escuro](https://chatgpt.com/library?file_id=libfile_d1130f3b147481918d5791a8b85244fb&account_id=personal)
 - [Moicano loiro e físico enxuto](https://chatgpt.com/library?file_id=libfile_511751e136f0819190b81e0101dc893d&account_id=personal)
 - [Jovem com cavanhaque loiro](https://chatgpt.com/library?file_id=libfile_6e1fbe1148788191b823d3c57a459292&account_id=personal) — aprovado com alteração para careca.
+
+## Prancha oficial — careca e figurinos (31/12/2026)
+
+![Modelo careca e figurinos](visual.webp)
+
+1. Regata preta oversized, calça cargo grafite larga, tênis preto e corrente prateada.
+2. Camisa preta estampada aberta sobre regata branca, calça social escura ampla e botas pretas.
+3. Regata branca, calça larga de treino preta, tênis branco e corrente prateada.
+4. Moletom vinho escuro com capuz abaixado, jeans cinza largo e tênis preto.
+
+A prancha substitui visualmente cabelo e barba dos estudos anteriores. A faixa etária impressa é apenas referência de aparência. Manter as tatuagens e cicatrizes; roupas sem marcas. A aprovação final do desenho e dos figurinos pode ser refinada pelo autor.
