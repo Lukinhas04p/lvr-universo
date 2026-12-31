@@ -62,3 +62,7 @@ Todos os figurinos e acessórios devem ser desenhados sem marcas, nomes ou logot
 ![Visual de treino e rua](treino_juju.webp)
 
 [Prancha original](https://chatgpt.com/library?file_id=libfile_dcd60feae2d48191b7e388386b401f0a&account_id=personal)
+
+## Família — Santiago (31/12/2026)
+
+[Santiago](../santiago/README.md) é irmão de Richard, membro de gangue e seu mentor: foi quem o forjou e ensinou tudo. Richard se distanciou após a prisão do irmão. Com Santiago, Richard é outra pessoa; a forma específica dessa mudança aguarda Lucas. A soltura acontecerá mais adiante, sem episódio definido. Não antecipar.
