@@ -24,3 +24,7 @@ Não preencher lacunas como fatos confirmados sem a decisão do criador.
 ## Santa Aurora — cidade de KAI (31/12/2026)
 
 [Santa Aurora — ficha geográfica e social](../locais/santa-aurora/README.md). Metrópole fictícia brasileira de grande porte, inspirada na diversidade urbana de São Paulo, Rio de Janeiro e Londrina, com praia, shoppings, morros, parques, comércio, esporte e vida cultural. Há famosos fictícios, jogadores, lutadores, músicos e outros profissionais. O nome e os distritos são criação delegada; o mapa preciso continua aberto.
+
+## Organizações criminosas
+
+[Três gangues de Santa Aurora](gangues/README.md) — uma regional associada a Richard de forma externa e duas grandes rivais metropolitanas. Nomes e identidades em proposta.
