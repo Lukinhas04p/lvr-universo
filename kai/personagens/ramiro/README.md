@@ -17,3 +17,15 @@ Ficha visual aprovada pelo autor em 31/12/2026. O chefe de Richard é o credor d
 - [Imagem de referência fornecida por Lucas](https://chatgpt.com/library?file_id=libfile_85c85199506c81919721724135a5b4ec&account_id=personal)
 - [Prancha original na biblioteca](https://chatgpt.com/library?file_id=libfile_1f8c6b5f4bd0819180966c2a3d18e756&account_id=personal)
 - [Quadro do EP03](../secundarios/ramiro.webp) e [referência de voz nativa](../secundarios/ramiro.mp3).
+
+## Figurinos alternativos — aprovados em 31/12/2026
+
+![Três figurinos](figurinos.webp)
+
+1. **Gala:** terno preto de três peças, camisa marfim, gravata preta, lenço de bolso, sapato social e relógio dourado. Cabelo curto penteado para trás, sem chapéu.
+2. **Casual:** camisa de linho bege aberta no colarinho, mangas dobradas, corrente de ouro, calça verde-oliva, mocassins marrons e chapéu preto.
+3. **Noturno:** sobretudo preto comprido, gola alta vinho, calça social preta, botas sociais, luvas de couro escuras e relógio dourado. Sem chapéu.
+
+Preservar exatamente a identidade facial, as proporções e a barba do modelo principal nos três figurinos. A roupa original preta com chapéu permanece válida.
+
+[Prancha original na biblioteca](https://chatgpt.com/library?file_id=libfile_2fd94791806c819190fd2f249509a027&account_id=personal)
