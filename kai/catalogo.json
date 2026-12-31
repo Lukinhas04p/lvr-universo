@@ -2,7 +2,7 @@
   "schema": 1,
   "obra": "KAI",
   "estudio": "LvR Studios",
-  "atualizado": "2026-12-30",
+  "atualizado": "2026-12-31",
   "estagio": "EP05 para avaliação",
   "continuidade": "CONTINUIDADE.md",
   "direcao": "producao/GUIA.md",
@@ -27,6 +27,12 @@
       "path": "referencias/moto-richard/moto_richard.webp",
       "ficha": "referencias/moto-richard/README.md",
       "status": "referência visual do EP02"
+    },
+    "santiago": {
+      "path": "personagens/santiago/visual.webp",
+      "ficha": "personagens/santiago/README.md",
+      "status": "cânone e direção aprovados; prancha e figurinos para revisão final",
+      "git_blob": "34ae2f18b9f543ae471d1a302aa43d5fbdf04859"
     }
   },
   "referencias": [
