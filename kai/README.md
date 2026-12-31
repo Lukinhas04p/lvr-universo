@@ -30,3 +30,5 @@ Série original de boxe em uma metrópole de futuro próximo. Criador: Lucas Vin
 Slogan LvR Studios: **Criamos mundos. Contamos lendas.**
 
 [Veículos urbanos — Gol branco e Civic preto](referencias/veiculos/README.md)
+
+[Cidade de KAI — Santa Aurora](locais/santa-aurora/README.md)
