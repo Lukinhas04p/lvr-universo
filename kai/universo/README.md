@@ -12,7 +12,7 @@ Pobreza, disciplina, autonomia, inteligência aplicada ao boxe, desigualdade, am
 
 ## Questões abertas
 
-- Nome e mapa da cidade, país exato, ano, sobrenome de Kai.
+- Mapa detalhado de Santa Aurora, estado, ano e sobrenome de Kai.
 - Circunstâncias e idades da perda dos pais.
 - Nomes de colegas, rival, organizador e personagens futuros.
 - Regras do circuito clandestino, prêmio habitual, história da oficina.
@@ -20,3 +20,7 @@ Pobreza, disciplina, autonomia, inteligência aplicada ao boxe, desigualdade, am
 - Qual versão dos acontecimentos dos vídeos de teste entrará na cronologia definitiva.
 
 Não preencher lacunas como fatos confirmados sem a decisão do criador.
+
+## Santa Aurora — cidade de KAI (31/12/2026)
+
+[Santa Aurora — ficha geográfica e social](../locais/santa-aurora/README.md). Metrópole fictícia brasileira de grande porte, inspirada na diversidade urbana de São Paulo, Rio de Janeiro e Londrina, com praia, shoppings, morros, parques, comércio, esporte e vida cultural. Há famosos fictícios, jogadores, lutadores, músicos e outros profissionais. O nome e os distritos são criação delegada; o mapa preciso continua aberto.
