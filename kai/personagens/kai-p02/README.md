@@ -65,4 +65,4 @@ Todos os figurinos e acessórios devem ser desenhados sem marcas, nomes ou logot
 
 ## Família — Santiago (31/12/2026)
 
-[Santiago](../santiago/README.md) é irmão de Richard, membro de gangue e seu mentor: foi quem o forjou e ensinou tudo. Richard se distanciou após a prisão do irmão. Com Santiago, Richard é outra pessoa; a forma específica dessa mudança aguarda Lucas. A soltura acontecerá mais adiante, sem episódio definido. Não antecipar.
+[Santiago](../santiago/README.md) tem 27 anos, é irmão de Richard, membro de gangue e seu mentor: foi quem o forjou e ensinou tudo. Richard se distanciou após a prisão do irmão por assassinato. Com Santiago, Richard é outra pessoa; a forma específica dessa mudança aguarda Lucas. A soltura acontecerá mais adiante, sem episódio definido. Não antecipar.
