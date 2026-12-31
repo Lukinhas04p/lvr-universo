@@ -25,3 +25,9 @@ Arquitetura brasileira contemporânea com futuro próximo, morros verdes, litora
 
 ## Em aberto
 População, área, mapa detalhado, estado, ano exato, nomes de instituições e celebridades, relações geográficas precisas dos locais já mostrados e localização de novos personagens. A cidade não estabelece ligação com Terras Eternas.
+
+## Conceito panorâmico inicial
+
+![Santa Aurora ao entardecer](panorama.webp)
+
+Prancha de referência ambiental, aguardando avaliação artística. A arte demonstra as regiões em conjunto; não é mapa métrico nem fixa a identidade dos figurantes ou a posição de residências já exibidas.
