@@ -24,3 +24,14 @@ No EP07, Júlia liga enquanto está na casa da avó de Kai e conta que os cobrad
 ## Direção visual
 
 Mesma estética gráfica de KAI, com contornos desenhados, retículas e hachuras. Preservar cabelo, olhos, pele, rosto e altura relativa. Nenhuma marca comercial nos figurinos.
+
+## Figurinos alternativos — aprovados em 31/12/2026
+
+![Quatro visuais](figurinos.webp)
+
+- Faculdade: suéter verde, jeans escuro, tênis brancos e bolsa de lona com livros.
+- Trabalho na recepção da clínica: camisa azul-clara, calça social azul-marinho, sapatilhas claras, crachá sem marca e cabelo preso.
+- Passeio: camiseta terracota, short bege, sandálias e bolsa transversal.
+- Ocasiões especiais: vestido midi verde-oliva e sandálias de salto discreto.
+
+Manter o modelo original de rosto, cachos, olhos verdes e sardas; nenhuma marca comercial. [Prancha original](https://chatgpt.com/library?file_id=libfile_76f0ec8c75fc81918b2e9d4974701b41&account_id=personal)
