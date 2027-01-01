@@ -46,3 +46,7 @@ O mundo de KAI possui uma grande metrópole brasileira fictícia chamada Santa A
 ## Locais de Morro do Horizonte — 31/12/2026
 
 Kai e Richard vivem na comunidade Morro do Horizonte. A [ficha dos cenários recorrentes](locais/santa-aurora/morro-do-horizonte/README.md) reúne oficina onde Kai trabalha (EP04), sua casa, kitnet de Richard (EP06) e bar da sinuca (EP07). Não confundir oficina e galpão de treino. Distâncias e mapa definitivo em aberto.
+
+## Ordem definida por Lucas em 01/01/2027
+
+[EP08 — Nascido para Isso](episodios/EP08_Richard.md) — Richard vence quatro lutas e recebe a ligação de Santiago no baile. Vídeo para avaliação. O episódio do sequestro de Kai passa para EP09 e precisa ser refeito. O arquivo anterior EP08.md fica como histórico.
