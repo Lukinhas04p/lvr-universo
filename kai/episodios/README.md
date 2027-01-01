@@ -20,3 +20,7 @@ Os vídeos completos permanecem nos arquivos privados do autor, vinculados pelo 
 [EP04 — Caminhos Cruzados](EP04.md) · [Kai_EP04_Caminhos_Cruzados.mp4](https://chatgpt.com/library?file_id=libfile_c0b96e9102a48191b594af31b122fc24&account_id=personal)
 
 [EP05 — Cada Golpe Tem um Preço](EP05.md) · [Kai_EP05_Cada_Golpe_Tem_um_Preco.mp4](https://chatgpt.com/library?file_id=libfile_4b6a0265cccc8191a1cbc2c540acfec9&account_id=personal)
+
+## Ordem definida por Lucas em 01/01/2027
+
+[EP08 — Nascido para Isso](EP08_Richard.md) — Richard vence quatro lutas e recebe a ligação de Santiago no baile. Vídeo para avaliação. O episódio do sequestro de Kai passa para EP09 e precisa ser refeito. O arquivo anterior EP08.md fica como histórico.
