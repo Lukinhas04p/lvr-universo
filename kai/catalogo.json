@@ -2,8 +2,8 @@
   "schema": 1,
   "obra": "KAI",
   "estudio": "LvR Studios",
-  "atualizado": "2026-12-31",
-  "estagio": "EP05 para avaliação",
+  "atualizado": "2027-01-01",
+  "estagio": "EP08 Richard para avaliação. EP09 Kai a refazer",
   "continuidade": "CONTINUIDADE.md",
   "direcao": "producao/GUIA.md",
   "arte": {
@@ -185,6 +185,13 @@
       "title": "Cada Golpe Tem um Preço",
       "duration_s": 90,
       "library_id": "libfile_4b6a0265cccc8191a1cbc2c540acfec9",
+      "status": "para avaliação"
+    },
+    {
+      "id": "ep08",
+      "title": "Nascido para Isso",
+      "duration_s": 91.458,
+      "library_id": "libfile_d26eff8e1dc481918c320e718c992c03",
       "status": "para avaliação"
     }
   ],
